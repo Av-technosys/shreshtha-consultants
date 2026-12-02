@@ -4,17 +4,30 @@ import { Container } from "@/components/common/container";
 
 interface ProjectHeroProps {
   title: string;
-  image: string;
+  image?: string;
+  aspectRatio?: number;
 }
 
-export function ProjectHero({ title, image }: ProjectHeroProps) {
+export function ProjectHero({ title, image, aspectRatio }: ProjectHeroProps) {
   return (
-    <section className="relative w-full h-[435px] md:h-[500px] flex flex-col justify-end">
-      <Image src={image} alt={title} fill className="object-cover" priority />
+    <section
+      className={`relative w-full ${aspectRatio ? "" : "h-[435px] md:h-[500px]"} flex flex-col justify-end bg-[#101418]`}
+      style={aspectRatio ? { aspectRatio } : undefined}
+    >
+      {image && (
+        <Image
+          src={image}
+          alt={title}
+          fill
+          sizes="100vw"
+          className="object-cover"
+          priority
+        />
+      )}
 
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-      <div className="relative z-10 w-full pb-[40px] md:pb-[50px]">
+      <div className={`relative z-10 w-full ${aspectRatio ? "pb-[16px] sm:pb-[30px] md:pb-[50px]" : "pb-[40px] md:pb-[50px]"}`}>
         <Container className="max-lg:px-[4%]">
           <h1 className="font-sans font-medium text-[40px] md:text-[56px] lg:text-[70px] leading-[1.05] md:leading-[73.5px] tracking-[-1.5px] md:tracking-[-2.8px] text-[#FFFFFF]">
             {title}

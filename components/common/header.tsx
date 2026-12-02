@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowRight, Menu, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Container } from "@/components/common/container";
 
 const navItems = [
@@ -37,24 +37,6 @@ export function Header() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
-  const [activeHash, setActiveHash] = useState("");
-
-  useEffect(() => {
-    function updateHash() {
-      setActiveHash(window.location.hash);
-    }
-
-    updateHash();
-    window.addEventListener("hashchange", updateHash);
-
-    return () => window.removeEventListener("hashchange", updateHash);
-  }, [pathname]);
-
-  useEffect(() => {
-    if (isOpen && isServicesRoute(pathname)) {
-      setIsServicesOpen(true);
-    }
-  }, [isOpen, pathname]);
 
   function closeMenu() {
     setIsOpen(false);

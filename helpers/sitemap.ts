@@ -21,6 +21,25 @@ const staticRoutes = [
 ] as const;
 
 const projectRoutes = [
+  "/projects/ashiana-oma/",
+  "/projects/briz-paras/",
+  "/projects/mahima-ecovista/",
+  "/projects/maia-casa-sia/",
+  "/projects/the-monarch/",
+  "/projects/trizila-villas/",
+  "/projects/valmiki-residence/",
+
+  "/projects/thar-dry-port/",
+  "/projects/top-town-plaza/",
+  "/projects/panama-beach-hotel/",
+  "/projects/ev-battery-manufacturing-factory/",
+  "/projects/poddar-institute/",
+
+  "/projects/rajasthan-mandapam/",
+  "/projects/matrix/",
+  "/projects/signature-summit/",
+
+  "/projects/eternal-heart-care-center/",
   "/projects/one8-commune/",
   "/projects/gt-central/",
   "/projects/dot-square/",

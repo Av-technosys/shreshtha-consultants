@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/projects/ehcc", destination: "/projects/eternal-heart-care-center", permanent: true },
+      { source: "/projects/thar", destination: "/projects/thar-dry-port", permanent: true },
+      { source: "/projects/maia-casacia", destination: "/projects/maia-casa-sia", permanent: true },
       { source: "/ai", destination: "/ai-mep", permanent: true },
       { source: "/ai-mep-design", destination: "/ai-mep", permanent: true },
       { source: "/services/electrical", destination: "/electrical", permanent: true },
