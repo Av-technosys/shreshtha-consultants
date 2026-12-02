@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, Suspense } from "react";
+import React, { useRef, Suspense } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
@@ -54,6 +54,134 @@ const projects = [
     details: "Jaipur",
     image: "/Projects/world trade park/wtp-hero.png",
     link: "/projects/world-trade-park",
+  },
+  {
+    id: "rajasthan-mandapam",
+    category: "COMMERCIAL",
+    title: "Rajasthan Mandapam",
+    details: "Jaipur · 9,000,000 sq. ft.",
+    image: "/Projects/Rajasthan Mandapam/rajasthan_mandapam_banner.jpg",
+    link: "/projects/rajasthan-mandapam",
+  },
+  {
+    id: "matrix",
+    category: "COMMERCIAL",
+    title: "Matrix",
+    details: "",
+    image: "/Projects/Matrix/matrix_banner.jpg",
+    link: "/projects/matrix",
+  },
+  {
+    id: "signature-summit",
+    category: "COMMERCIAL",
+    title: "Signature Summit",
+    details: "Jaipur",
+    image: "/Projects/Signature Summit/signature_summit_4.jpg",
+    link: "/projects/signature-summit",
+  },
+  {
+    id: "thar-dry-port",
+    category: "COMMERCIAL",
+    title: "Thar Dry Port",
+    details: "",
+    image: "/Projects/Thar/thar_4.jpeg",
+    link: "/projects/thar-dry-port",
+  },
+  {
+    id: "top-town-plaza",
+    category: "COMMERCIAL",
+    title: "Top Town Plaza",
+    details: "Australia · 500,000 sq. ft.",
+    image: "/Projects/Top Town Plaza/top_town_plaza_2.png",
+    link: "/projects/top-town-plaza",
+  },
+  {
+    id: "panama-beach-hotel",
+    category: "HOSPITALITY",
+    title: "Panama Beach Hotel",
+    details: "Panama City Beach, Florida, USA · 650,000 sq. ft.",
+    image: "/Projects/Panama Beach Hotel/panama_beach_hotel_banner.png",
+    link: "/projects/panama-beach-hotel",
+  },
+  {
+    id: "ev-battery-manufacturing-factory",
+    category: "INDUSTRIAL",
+    title: "EV Battery Manufacturing Factory",
+    details: "China · 1,200,000 sq. ft.",
+    image: "/Projects/EV Battery Manufacturing Factory/ev_battery_manufacturing_factory_banner.png",
+    link: "/projects/ev-battery-manufacturing-factory",
+  },
+  {
+    id: "poddar-institute",
+    category: "INSTITUTIONAL",
+    title: "Poddar Institute",
+    details: "Jaipur, Rajasthan · 1,000,000 sq. ft.",
+    image: "/Projects/Poddar Institute/poddar_institute_banner.jpeg",
+    link: "/projects/poddar-institute",
+  },
+  {
+    id: "ashiana-oma",
+    category: "RESIDENTIAL",
+    title: "Ashiana OMA",
+    details: "Jaipur · 1,150,000 sq. ft.",
+    image: "/Projects/Ashiana OMA/ashiana_oma_banner.png",
+    link: "/projects/ashiana-oma",
+  },
+  {
+    id: "briz-paras",
+    category: "RESIDENTIAL",
+    title: "Briz Paras",
+    details: "Bhilwara · 60,000",
+    image: "/Projects/Brij Paras/briz_paras_banner.jpg",
+    link: "/projects/briz-paras",
+  },
+  {
+    id: "mahima-ecovista",
+    category: "RESIDENTIAL",
+    title: "Mahima Ecovista",
+    details: "Jaipur · 550,000 sq. ft.",
+    image: "/Projects/Mahima Ecovista/mahima_ecovista_4.png",
+    link: "/projects/mahima-ecovista",
+  },
+  {
+    id: "maia-casa-sia",
+    category: "RESIDENTIAL",
+    title: "Maia Casa Sia",
+    details: "Chennai · 200,000 sq. ft.",
+    image: "/Projects/MAIA Casacia/maia_casacia_banner.jpg",
+    link: "/projects/maia-casa-sia",
+  },
+  {
+    id: "the-monarch",
+    category: "RESIDENTIAL",
+    title: "The Monarch",
+    details: "Jaipur · 2,00,000",
+    image: "/Projects/The Monarch/the_monarch_banner.jpg",
+    link: "/projects/the-monarch",
+  },
+  {
+    id: "trizila-villas",
+    category: "RESIDENTIAL",
+    title: "Trizila Villas",
+    details: "Dubai · 520,000 sq. ft.",
+    image: "/Projects/Trizila Villas/trizila_villas_banner.png",
+    link: "/projects/trizila-villas",
+  },
+  {
+    id: "valmiki-residence",
+    category: "RESIDENTIAL",
+    title: "Valmiki Residence",
+    details: "Jaipur · 35,000",
+    image: "/Projects/Valmiki Residence/valmiki_residence_banner.jpg",
+    link: "/projects/valmiki-residence",
+  },
+  {
+    id: "eternal-heart-care-center",
+    category: "HEALTHCARE",
+    title: "Eternal Heart Care Center",
+    details: "Jaipur · 500,000 sq. ft.",
+    image: "/Projects/EHCC/ehcc_4.jpg",
+    link: "/projects/eternal-heart-care-center",
   },
   {
     id: "rajasthan-hospital",
@@ -217,29 +345,13 @@ const projects = [
   },
 ];
 
-let cachedVisibleCount = 9;
+const PROJECTS_PER_PAGE = 9;
 
 function ProjectsGridContent() {
   const searchParams = useSearchParams();
   const activeCategory = searchParams.get("category") || "All Projects";
 
-  const [visibleCount, setVisibleCount] = useState(cachedVisibleCount);
-  const prevCategoryRef = React.useRef(activeCategory);
-
-  useEffect(() => {
-    if (prevCategoryRef.current !== activeCategory) {
-      const timeoutId = window.setTimeout(() => {
-        setVisibleCount(9);
-        cachedVisibleCount = 9;
-      }, 0);
-      prevCategoryRef.current = activeCategory;
-      return () => window.clearTimeout(timeoutId);
-    }
-  }, [activeCategory]);
-
-  useEffect(() => {
-    cachedVisibleCount = visibleCount;
-  }, [visibleCount]);
+  const resultsRef = useRef<HTMLElement>(null);
 
   const filteredProjects =
     activeCategory === "All Projects"
@@ -251,51 +363,107 @@ function ProjectsGridContent() {
           return p.category.toUpperCase() === activeCategory.toUpperCase();
         });
 
-  const visibleProjects = filteredProjects.slice(0, visibleCount);
+  const totalPages = Math.max(1, Math.ceil(filteredProjects.length / PROJECTS_PER_PAGE));
+  const requestedPage = Number(searchParams.get("page") || "1");
+  const currentPage = Number.isSafeInteger(requestedPage)
+    ? Math.min(totalPages, Math.max(1, requestedPage))
+    : 1;
+  const startIndex = (currentPage - 1) * PROJECTS_PER_PAGE;
+  const visibleProjects = filteredProjects.slice(startIndex, startIndex + PROJECTS_PER_PAGE);
+
+  function pageHref(page: number) {
+    const params = new URLSearchParams(searchParams.toString());
+    if (page === 1) params.delete("page");
+    else params.set("page", String(page));
+    return `/projects${params.size ? `?${params.toString()}` : ""}`;
+  }
+
+  function scrollToResults() {
+    resultsRef.current?.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+      block: "start",
+    });
+  }
 
   return (
-    <section className="w-full bg-[#F7F6F2] pb-[80px] lg:pb-[120px] pt-[48px] lg:pt-[80px] font-inter text-[16px] font-normal leading-[25.6px] text-[#101418]">
+    <section ref={resultsRef} aria-label="Project results" className="w-full scroll-mt-[100px] bg-[#F7F6F2] pb-[80px] lg:pb-[120px] pt-[48px] lg:pt-[80px] font-inter text-[16px] font-normal leading-[25.6px] text-[#101418]">
       <Container className="max-lg:px-[4%]">
+        <div className="mb-[24px] flex flex-wrap items-center justify-between gap-2">
+          <h2 className="font-archivo text-[20px] font-semibold md:text-[24px]">
+            {activeCategory}
+          </h2>
+          <p aria-live="polite" aria-atomic="true" className="text-[13px] text-[#5C6570]">
+            Showing {filteredProjects.length ? startIndex + 1 : 0}–{Math.min(startIndex + PROJECTS_PER_PAGE, filteredProjects.length)} of {filteredProjects.length} projects
+          </p>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[28px]">
           {visibleProjects.map((project) => (
             <Link
               key={project.id}
               href={project.link}
-              className="group block relative w-full aspect-[1.3] md:aspect-[1.2] lg:h-[320px] lg:aspect-auto rounded-[16px] overflow-hidden"
+              className="group block relative w-full aspect-[1.3] md:aspect-[1.2] lg:h-[320px] lg:aspect-auto rounded-[16px] overflow-hidden bg-[#101418]"
             >
-              <Image
-                src={project.image}
-                alt={project.title}
-                fill
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
-              />
+              {project.image && (
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              )}
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#101418]/90 via-[#101418]/20 to-transparent" />
 
               <div className="absolute bottom-0 left-0 w-full p-[24px] flex flex-col items-start z-10">
-                <span className="mb-[4px] uppercase font-archivo text-[11px] md:text-[12px] font-semibold leading-[1.6] tracking-[1.92px] text-[#ED2967]">
-                  {project.category}
-                </span>
+                {project.category && (
+                  <span className="mb-[4px] uppercase font-archivo text-[11px] md:text-[12px] font-semibold leading-[1.6] tracking-[1.92px] text-[#ED2967]">
+                    {project.category}
+                  </span>
+                )}
                 <h3 className="mb-[4px] font-archivo text-[20px] md:text-[23px] font-bold leading-[1.15] tracking-[-0.69px] text-[#FFFFFF]">
                   {project.title}
                 </h3>
-                <p className="font-inter text-[12px] md:text-[13.5px] font-normal leading-[1.6] text-white/65">
-                  {project.details}
-                </p>
+                {project.details && (
+                  <p className="font-inter text-[12px] md:text-[13.5px] font-normal leading-[1.6] text-white/65">
+                    {project.details}
+                  </p>
+                )}
               </div>
             </Link>
           ))}
         </div>
 
-        {visibleCount < filteredProjects.length && (
-          <div className="mt-[48px] md:mt-[64px] flex justify-center w-full">
-            <button
-              onClick={() => setVisibleCount((prev) => prev + filteredProjects.length)}
-              className="border border-[#101418] rounded-full px-[24px] md:px-[32px] py-[10px] md:py-[12px] transition-colors duration-300 hover:bg-[#101418] hover:text-[#FFFFFF] text-[#101418] flex items-center justify-center gap-2 font-archivo text-[13px] md:text-[14px] font-semibold leading-[1.5]"
-            >
-              Show More Projects &rarr;
-            </button>
-          </div>
+        {totalPages > 1 && (
+          <nav aria-label="Project pages" className="mt-[40px] flex flex-wrap items-center justify-center gap-2 border-t border-black/10 pt-[28px] md:mt-[48px]">
+            {currentPage > 1 ? (
+              <Link href={pageHref(currentPage - 1)} scroll={false} onClick={scrollToResults} rel="prev" className="rounded-full border border-black/15 px-4 py-3 font-archivo text-[13px] font-semibold transition-colors hover:border-[#101418] hover:bg-[#101418] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ED2967]">
+                &larr; Previous
+              </Link>
+            ) : (
+              <span aria-disabled="true" className="rounded-full border border-black/10 px-4 py-3 font-archivo text-[13px] font-semibold text-black/30">&larr; Previous</span>
+            )}
+            {Array.from({ length: totalPages }, (_, index) => index + 1).map((page) => (
+              <Link
+                key={page}
+                href={pageHref(page)}
+                scroll={false}
+                onClick={scrollToResults}
+                aria-label={`Page ${page}`}
+                aria-current={page === currentPage ? "page" : undefined}
+                className={`flex h-11 w-11 items-center justify-center rounded-full border font-archivo text-[14px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ED2967] ${page === currentPage ? "border-[#ED2967] bg-[#ED2967] text-white" : "border-black/15 hover:border-[#101418] hover:bg-[#101418] hover:text-white"}`}
+              >
+                {page}
+              </Link>
+            ))}
+            {currentPage < totalPages ? (
+              <Link href={pageHref(currentPage + 1)} scroll={false} onClick={scrollToResults} rel="next" className="rounded-full border border-black/15 px-4 py-3 font-archivo text-[13px] font-semibold transition-colors hover:border-[#101418] hover:bg-[#101418] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ED2967]">
+                Next &rarr;
+              </Link>
+            ) : (
+              <span aria-disabled="true" className="rounded-full border border-black/10 px-4 py-3 font-archivo text-[13px] font-semibold text-black/30">Next &rarr;</span>
+            )}
+          </nav>
         )}
       </Container>
     </section>

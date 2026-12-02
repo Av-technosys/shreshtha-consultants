@@ -4,19 +4,10 @@ import React, { Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Container } from "@/components/common/container";
 
-let isInitialLoad = true;
-
 function ProjectsListingHeroContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const activeCategory = searchParams.get("category") || "All Projects";
-
-  React.useEffect(() => {
-    if (isInitialLoad && activeCategory !== "All Projects") {
-      router.replace("/projects", { scroll: false });
-    }
-    isInitialLoad = false;
-  }, [activeCategory, router]);
 
   const categories = [
     "All Projects",
