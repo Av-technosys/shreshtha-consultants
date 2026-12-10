@@ -24,15 +24,15 @@ export default function GTCentralPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="GT Central"
-        image="/Projects/gt Central/gt Central_hero.png"
+        image="/Projects/gt Central/gt Central_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="GT Central is a prominent retail and entertainment complex in Jaipur, where Shreshtha Consultancy provided end-to-end MEP solutions. Our services ensured efficient HVAC, electrical, and plumbing systems tailored for a high-traffic commercial environment. The design focused on user comfort, energy efficiency, and smooth integration with the building's modern infrastructure."
         images={[
-          "/Projects/gt Central/gt Central_img1.png",
-          "/Projects/gt Central/gt Central_img2.png",
-          "/Projects/gt Central/gt Central_img3.png"
+          "/Projects/gt Central/gt Central_img1.webp",
+          "/Projects/gt Central/gt Central_img2.webp",
+          "/Projects/gt Central/gt Central_img3.webp"
         ]}
       />
     </main>

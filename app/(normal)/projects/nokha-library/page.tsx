@@ -24,15 +24,15 @@ export default function NokhaPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Nokha Library"
-        image="/Projects/nokha library/nokha library_hero.png"
+        image="/Projects/nokha library/nokha library_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="Nokha Library is a vital knowledge hub for students and competitive exam aspirants. Shreshtha Consultants provided MEP consultancy, designing rainwater management systems that reused terrace runoff from natural grass surfaces for drainage, ensuring sustainable water use."
         images={[
-          "/Projects/nokha library/nokha library_img1.png",
-          "/Projects/nokha library/nokha library_img2.jpg",
-          "/Projects/nokha library/nokha library_img3.png"
+          "/Projects/nokha library/nokha library_img1.webp",
+          "/Projects/nokha library/nokha library_img2.webp",
+          "/Projects/nokha library/nokha library_img3.webp"
         ]}
       />
     </main>

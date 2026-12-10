@@ -2,9 +2,10 @@
 
 import React, { useRef, Suspense } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import { ProjectImage } from "@/components/projects/project-image";
 import { useSearchParams } from "next/navigation";
 import { Container } from "@/components/common/container";
+import { ProjectGridSkeleton } from "@/components/common/page-skeleton";
 
 const projects = [
   {
@@ -12,7 +13,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "One8 Commune",
     details: "Jaipur · 13,000 sq.ft",
-    image: "/Projects/one8 Commune/one8 Commune.png",
+    image: "/Projects/one8 Commune/one8 Commune.webp",
     link: "/projects/one8-commune",
   },
   {
@@ -20,7 +21,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "GT Central",
     details: "Jaipur",
-    image: "/Projects/gt Central/gt Central.png",
+    image: "/Projects/gt Central/gt Central.webp",
     link: "/projects/gt-central",
   },
   {
@@ -28,7 +29,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Dot Square",
     details: "Jaipur",
-    image: "/Projects/dot square/dot square.png",
+    image: "/Projects/dot square/dot square.webp",
     link: "/projects/dot-square",
   },
   {
@@ -36,7 +37,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Urban Square Mall",
     details: "Jaipur",
-    image: "/Projects/urban square/urban square.png",
+    image: "/Projects/urban square/urban square.webp",
     link: "/projects/urban-square",
   },
   {
@@ -44,7 +45,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "GT Landmark",
     details: "Jaipur",
-    image: "/Projects/gt Landmark/gt Landmark.png",
+    image: "/Projects/gt Landmark/gt Landmark.webp",
     link: "/projects/gt-landmark",
   },
    {
@@ -52,7 +53,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "World Trade Park",
     details: "Jaipur",
-    image: "/Projects/world trade park/wtp-hero.png",
+    image: "/Projects/world trade park/wtp-hero.webp",
     link: "/projects/world-trade-park",
   },
   {
@@ -60,7 +61,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Rajasthan Mandapam",
     details: "Jaipur · 9,000,000 sq. ft.",
-    image: "/Projects/Rajasthan Mandapam/rajasthan_mandapam_banner.jpg",
+    image: "/Projects/Rajasthan Mandapam/rajasthan_mandapam_banner.webp",
     link: "/projects/rajasthan-mandapam",
   },
   {
@@ -68,7 +69,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Matrix",
     details: "",
-    image: "/Projects/Matrix/matrix_banner.jpg",
+    image: "/Projects/Matrix/matrix_banner.webp",
     link: "/projects/matrix",
   },
   {
@@ -76,7 +77,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Signature Summit",
     details: "Jaipur",
-    image: "/Projects/Signature Summit/signature_summit_4.jpg",
+    image: "/Projects/Signature Summit/signature_summit_4.webp",
     link: "/projects/signature-summit",
   },
   {
@@ -84,7 +85,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Thar Dry Port",
     details: "",
-    image: "/Projects/Thar/thar_4.jpeg",
+    image: "/Projects/Thar/thar_4.webp",
     link: "/projects/thar-dry-port",
   },
   {
@@ -92,7 +93,7 @@ const projects = [
     category: "COMMERCIAL",
     title: "Top Town Plaza",
     details: "Australia · 500,000 sq. ft.",
-    image: "/Projects/Top Town Plaza/top_town_plaza_2.png",
+    image: "/Projects/Top Town Plaza/top_town_plaza_2.webp",
     link: "/projects/top-town-plaza",
   },
   {
@@ -100,7 +101,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "Panama Beach Hotel",
     details: "Panama City Beach, Florida, USA · 650,000 sq. ft.",
-    image: "/Projects/Panama Beach Hotel/panama_beach_hotel_banner.png",
+    image: "/Projects/Panama Beach Hotel/panama_beach_hotel_banner.webp",
     link: "/projects/panama-beach-hotel",
   },
   {
@@ -108,7 +109,7 @@ const projects = [
     category: "INDUSTRIAL",
     title: "EV Battery Manufacturing Factory",
     details: "China · 1,200,000 sq. ft.",
-    image: "/Projects/EV Battery Manufacturing Factory/ev_battery_manufacturing_factory_banner.png",
+    image: "/Projects/EV Battery Manufacturing Factory/ev_battery_manufacturing_factory_banner.webp",
     link: "/projects/ev-battery-manufacturing-factory",
   },
   {
@@ -116,7 +117,7 @@ const projects = [
     category: "INSTITUTIONAL",
     title: "Poddar Institute",
     details: "Jaipur, Rajasthan · 1,000,000 sq. ft.",
-    image: "/Projects/Poddar Institute/poddar_institute_banner.jpeg",
+    image: "/Projects/Poddar Institute/poddar_institute_banner.webp",
     link: "/projects/poddar-institute",
   },
   {
@@ -124,7 +125,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Ashiana OMA",
     details: "Jaipur · 1,150,000 sq. ft.",
-    image: "/Projects/Ashiana OMA/ashiana_oma_banner.png",
+    image: "/Projects/Ashiana OMA/ashiana_oma_banner.webp",
     link: "/projects/ashiana-oma",
   },
   {
@@ -132,7 +133,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Briz Paras",
     details: "Bhilwara · 60,000",
-    image: "/Projects/Brij Paras/briz_paras_banner.jpg",
+    image: "/Projects/Brij Paras/briz_paras_banner.webp",
     link: "/projects/briz-paras",
   },
   {
@@ -140,7 +141,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Mahima Ecovista",
     details: "Jaipur · 550,000 sq. ft.",
-    image: "/Projects/Mahima Ecovista/mahima_ecovista_4.png",
+    image: "/Projects/Mahima Ecovista/mahima_ecovista_4.webp",
     link: "/projects/mahima-ecovista",
   },
   {
@@ -148,7 +149,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Maia Casa Sia",
     details: "Chennai · 200,000 sq. ft.",
-    image: "/Projects/MAIA Casacia/maia_casacia_banner.jpg",
+    image: "/Projects/MAIA Casacia/maia_casacia_banner.webp",
     link: "/projects/maia-casa-sia",
   },
   {
@@ -156,7 +157,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "The Monarch",
     details: "Jaipur · 2,00,000",
-    image: "/Projects/The Monarch/the_monarch_banner.jpg",
+    image: "/Projects/The Monarch/the_monarch_banner.webp",
     link: "/projects/the-monarch",
   },
   {
@@ -164,7 +165,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Trizila Villas",
     details: "Dubai · 520,000 sq. ft.",
-    image: "/Projects/Trizila Villas/trizila_villas_banner.png",
+    image: "/Projects/Trizila Villas/trizila_villas_banner.webp",
     link: "/projects/trizila-villas",
   },
   {
@@ -172,7 +173,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Valmiki Residence",
     details: "Jaipur · 35,000",
-    image: "/Projects/Valmiki Residence/valmiki_residence_banner.jpg",
+    image: "/Projects/Valmiki Residence/valmiki_residence_banner.webp",
     link: "/projects/valmiki-residence",
   },
   {
@@ -180,7 +181,7 @@ const projects = [
     category: "HEALTHCARE",
     title: "Eternal Heart Care Center",
     details: "Jaipur · 500,000 sq. ft.",
-    image: "/Projects/EHCC/ehcc_4.jpg",
+    image: "/Projects/EHCC/ehcc_4.webp",
     link: "/projects/eternal-heart-care-center",
   },
   {
@@ -188,7 +189,7 @@ const projects = [
     category: "HEALTHCARE",
     title: "Rajasthan Hospital",
     details: "Jaipur",
-    image: "/Projects/rajasthan hospital/rajasthan hospital.png",
+    image: "/Projects/rajasthan hospital/rajasthan hospital.webp",
     link: "/projects/rajasthan-hospital",
   },
   {
@@ -196,7 +197,7 @@ const projects = [
     category: "HEALTHCARE",
     title: "SUM Hospital",
     details: "Bhubaneswar",
-    image: "/Projects/sum hospital/sum hospital.png",
+    image: "/Projects/sum hospital/sum hospital.webp",
     link: "/projects/sum-hospital",
   },
   {
@@ -204,7 +205,7 @@ const projects = [
     category: "HEALTHCARE",
     title: "JIMS",
     details: "Greater Noida",
-    image: "/Projects/jims/jims.png",
+    image: "/Projects/jims/jims.webp",
     link: "/projects/jims-hospital",
   },
   {
@@ -212,7 +213,7 @@ const projects = [
     category: "HEALTHCARE",
     title: "BST",
     details: "Jaipur",
-    image: "/Projects/bst/bst.png",
+    image: "/Projects/bst/bst.webp",
     link: "/projects/bst-hospital",
   },
   {
@@ -220,7 +221,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "Hotel Suryagarh Palace",
     details: "Jaisalmer",
-    image: "/Projects/hotel suryagarh palace/suryagarh.png",
+    image: "/Projects/hotel suryagarh palace/suryagarh.webp",
     link: "/projects/hotel-suryagarh-palace",
   },
   {
@@ -228,7 +229,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "Hotel Rambagh Palace",
     details: "Jaipur",
-    image: "/Projects/hotel rambagh palace/rambagh.png",
+    image: "/Projects/hotel rambagh palace/rambagh.webp",
     link: "/projects/hotel-rambagh-palace",
   },
   {
@@ -236,7 +237,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "Umaid Bhawan Palace",
     details: "Jodhpur",
-    image: "/Projects/umaid bhawan palace/umaid bhawan.png",
+    image: "/Projects/umaid bhawan palace/umaid bhawan.webp",
     link: "/projects/umaid-bhawan-palace",
   },
   {
@@ -244,7 +245,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "ITC Jawai",
     details: "Jawai, Rajasthan",
-    image: "/Projects/itc jawai/itc-jawai.png",
+    image: "/Projects/itc jawai/itc-jawai.webp",
     link: "/projects/itc-jawai",
   },
   {
@@ -252,7 +253,7 @@ const projects = [
     category: "HOSPITALITY",
     title: "Anantara Jewel Bagh",
     details: "Jaipur",
-    image: "/Projects/anantara jewel bagh/anantara jewels.png",
+    image: "/Projects/anantara jewel bagh/anantara jewels.webp",
     link: "/projects/jewel-bagh",
   },
   {
@@ -260,7 +261,7 @@ const projects = [
     category: "INDUSTRIAL",
     title: "Savio Factory",
     details: "Jaipur · 30,000 sq.ft",
-    image: "/Projects/savio factory/Savio factory.png",
+    image: "/Projects/savio factory/Savio factory.webp",
     link: "/projects/savio-factory",
   },
   {
@@ -268,7 +269,7 @@ const projects = [
     category: "INDUSTRIAL",
     title: "Gurukripa Factory",
     details: "Jaipur",
-    image: "/Projects/gurukripa factory/gurukripa.png",
+    image: "/Projects/gurukripa factory/gurukripa.webp",
     link: "/projects/gurukripa-factory",
   },
   {
@@ -276,7 +277,7 @@ const projects = [
     category: "INDUSTRIAL",
     title: "Salasar Balaji Creation",
     details: "Jaipur",
-    image: "/Projects/salasar balaji creation/salasar balaji creation.png",
+    image: "/Projects/salasar balaji creation/salasar balaji creation.webp",
     link: "/projects/salasar-balaji-creation",
   },
   {
@@ -284,7 +285,7 @@ const projects = [
     category: "INSTITUTIONAL",
     title: "Jaswant Gargh School",
     details: "Rajasthan",
-    image: "/Projects/jaswant gargh school/jaswant gargh school.png",
+    image: "/Projects/jaswant gargh school/jaswant gargh school.webp",
     link: "/projects/jaswant-gargh-school",
   },
   {
@@ -292,7 +293,7 @@ const projects = [
     category: "INSTITUTIONAL",
     title: "GSIS School",
     details: "Jaipur",
-    image: "/Projects/gsis school/gsis school.png",
+    image: "/Projects/gsis school/gsis school_png.webp",
     link: "/projects/gsis-school",
   },
   {
@@ -300,7 +301,7 @@ const projects = [
     category: "INSTITUTIONAL",
     title: "DWPS",
     details: "Delhi",
-    image: "/Projects/dwps/dwps.png",
+    image: "/Projects/dwps/dwps.webp",
     link: "/projects/delhi-world-public-school",
   },
   {
@@ -308,7 +309,7 @@ const projects = [
     category: "INSTITUTIONAL",
     title: "Nokha Library",
     details: "Jaipur · 25,000 sq.ft",
-    image: "/Projects/nokha library/nokha library.png",
+    image: "/Projects/nokha library/nokha library.webp",
     link: "/projects/nokha-library",
   },
   {
@@ -316,7 +317,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Narsi Villa",
     details: "Jaipur",
-    image: "/Projects/narsi villa/narsi villa.png",
+    image: "/Projects/narsi villa/narsi villa.webp",
     link: "/projects/narsi-villa",
   },
   {
@@ -324,7 +325,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "KGK Amulya",
     details: "Jaipur",
-    image: "/Projects/kgk amulya/kgk amulya.png",
+    image: "/Projects/kgk amulya/kgk amulya.webp",
     link: "/projects/kgk-amulya",
   },
   {
@@ -332,7 +333,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "ACL Green",
     details: "Jaipur",
-    image: "/Projects/ACL green/ACL green.png",
+    image: "/Projects/ACL green/ACL green.webp",
     link: "/projects/acl-greens",
   },
   {
@@ -340,7 +341,7 @@ const projects = [
     category: "RESIDENTIAL",
     title: "Goyal House",
     details: "Jaipur · 20,000 sq.ft",
-    image: "/Projects/goyal house/goyal house.png",
+    image: "/Projects/goyal house/goyal house.webp",
     link: "/projects/goyal-house",
   },
 ];
@@ -397,18 +398,20 @@ function ProjectsGridContent() {
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[28px]">
-          {visibleProjects.map((project) => (
+          {visibleProjects.map((project, index) => (
             <Link
               key={project.id}
               href={project.link}
               className="group block relative w-full aspect-[1.3] md:aspect-[1.2] lg:h-[320px] lg:aspect-auto rounded-[16px] overflow-hidden bg-[#101418]"
             >
               {project.image && (
-                <Image
+                <ProjectImage
                   src={project.image}
                   alt={project.title}
                   fill
                   sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 33vw"
+                  loading={index < 3 ? "eager" : "lazy"}
+                  fetchPriority={index === 0 ? "high" : "auto"}
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               )}
@@ -472,7 +475,7 @@ function ProjectsGridContent() {
 
 export function ProjectsGrid() {
   return (
-    <Suspense fallback={null}>
+    <Suspense fallback={<ProjectGridSkeleton />}>
       <ProjectsGridContent />
     </Suspense>
   );

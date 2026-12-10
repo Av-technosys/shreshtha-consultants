@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ProjectImage } from "@/components/projects/project-image";
 import Link from "next/link";
 import { Maximize2 } from "lucide-react";
 import { Container } from "@/components/common/container";
@@ -8,37 +8,37 @@ const projects = [
   {
     title: "Hotel Rambagh Palace",
     meta: "Jaipur · 100 Rooms · Taj Group",
-    src: "/Projects/rambagh.png",
+    src: "/Projects/rambagh.webp",
     href: "/projects/hotel-rambagh-palace",
   },
   {
     title: "ITC Jawai",
     meta: "Jaipur · 125,000 sq.ft",
-    src: "/Projects/ITC jawai.png",
+    src: "/Projects/ITC jawai.webp",
     href: "/projects/itc-jawai",
   },
   {
     title: "Nokha Library",
     meta: "Rajasthan · 25,000 sq.ft",
-    src: "/Projects/Nokha.png",
+    src: "/Projects/Nokha.webp",
     href: "/projects/nokha-library",
   },
   {
     title: "Goyal Residence",
     meta: "Jaipur · 20,000 sq.ft",
-    src: "/Projects/GoyalResidence.png",
+    src: "/Projects/GoyalResidence.webp",
     href: "/projects/goyal-house",
   },
   {
     title: "Savio Factory",
     meta: "Jaipur · 30,000 sq.ft",
-    src: "/Projects/SavioFactory.png",
+    src: "/Projects/SavioFactory.webp",
     href: "/projects/savio-factory",
   },
   {
     title: "World Trade Park",
     meta: "Jaipur",
-    src: "/Projects/WorldTradePark.png",
+    src: "/Projects/WorldTradePark.webp",
     href: "/projects/world-trade-park",
   },
 ];
@@ -98,7 +98,7 @@ function ProjectCard({
   return (
     <Link href={href} className="group relative block overflow-hidden rounded-[18px] bg-[#101418]">
       <div className="relative aspect-[16/10] overflow-hidden">
-        <Image
+        <ProjectImage
           src={src}
           alt={title}
           fill

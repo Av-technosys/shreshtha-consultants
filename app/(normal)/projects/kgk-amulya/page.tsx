@@ -24,15 +24,15 @@ export default function KgkAmulyaPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="KGK Amulya"
-        image="/Projects/kgk amulya/kgk amulya_hero.png"
+        image="/Projects/kgk amulya/kgk amulya_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="For the globally renowned KGK Group, Shreshtha Consultants provided complete MEP consultancy across its residential projects. Our designs emphasized energy efficiency, safety, and sustainability while matching the luxury standards of one of the world's leading names in gems, jewellery, and real estate."
         images={[
-          "/Projects/kgk amulya/kgk amulya_img1.png",
-          "/Projects/kgk amulya/kgk amulya_img2.png",
-          "/Projects/kgk amulya/kgk amulya_img3.png"
+          "/Projects/kgk amulya/kgk amulya_img1.webp",
+          "/Projects/kgk amulya/kgk amulya_img2.webp",
+          "/Projects/kgk amulya/kgk amulya_img3.webp"
         ]}
       />
     </main>

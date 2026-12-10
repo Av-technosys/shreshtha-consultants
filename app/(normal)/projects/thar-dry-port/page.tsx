@@ -20,15 +20,15 @@ export default function TharDryPortPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Thar Dry Port"
-        image="/Projects/Thar/thar_banner.jpeg"
+        image="/Projects/Thar/thar_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="The Thar Dry Port is an inland container depot and logistics facility serving the movement of import and export cargo. Shreshtha Consultants provided MEPF consultancy to support the facility’s operational infrastructure, where dependable building services are essential to logistics, cargo handling and day-to-day operations. The engineering approach is shaped by the needs of a specialised logistics environment, with an emphasis on coordinated, robust and reliable services."
         images={[
-          "/Projects/Thar/thar_1.jpeg",
-          "/Projects/Thar/thar_2.jpeg",
-          "/Projects/Thar/thar_3.jpeg",
+          "/Projects/Thar/thar_1.webp",
+          "/Projects/Thar/thar_2.webp",
+          "/Projects/Thar/thar_3.webp",
         ]}
       />
     </main>

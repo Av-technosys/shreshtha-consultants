@@ -24,14 +24,14 @@ export default function TajPratapMahalPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Taj Pratap Mahal"
-        image="/Projects/hotel suryagarh palace/suryagarh_hero.png"
+        image="/Projects/hotel suryagarh palace/Suryagargh_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="MEP consultancy for Taj Pratap Mahal, Pushkar, Rajasthan. A 125,000 sq. ft heritage-style property with robust electrical, HVAC & plumbing design delivered by Shreshtha Consultants."
         images={[
-          "/Projects/hotel suryagarh palace/suryagarh_img1.png",
-          "/Projects/hotel suryagarh palace/suryagarh_img2.png"
+          "/Projects/hotel suryagarh palace/Suryagarh_img1.webp",
+          "/Projects/hotel suryagarh palace/Suryagarh_img2.webp"
         ]}
       />
     </main>

@@ -4,6 +4,41 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@layer components {
+.skeleton-block {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: #e5e4df;
+}
+
+.skeleton-dark {
+  background-color: #2c3036;
+}
+
+.skeleton-block::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, rgb(255 255 255 / 45%) 50%, transparent 80%);
+  transform: translateX(-100%);
+  animation: skeleton-shimmer 1.8s ease-in-out infinite;
+}
+
+.skeleton-dark::after {
+  opacity: 0.15;
+}
+}
+
+@keyframes skeleton-shimmer {
+  to { transform: translateX(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-block::after { animation: none; }
+}
+
 @theme {
   --font-archivo: var(--font-archivo-family), sans-serif;
   --font-inter: var(--font-inter-family), sans-serif;

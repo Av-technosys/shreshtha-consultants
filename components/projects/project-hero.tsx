@@ -1,5 +1,5 @@
 import React from "react";
-import Image from "next/image";
+import { ProjectImage } from "@/components/projects/project-image";
 import { Container } from "@/components/common/container";
 
 interface ProjectHeroProps {
@@ -15,13 +15,13 @@ export function ProjectHero({ title, image, aspectRatio }: ProjectHeroProps) {
       style={aspectRatio ? { aspectRatio } : undefined}
     >
       {image && (
-        <Image
+        <ProjectImage
           src={image}
           alt={title}
           fill
           sizes="100vw"
           className="object-cover"
-          priority
+          preload
         />
       )}
 

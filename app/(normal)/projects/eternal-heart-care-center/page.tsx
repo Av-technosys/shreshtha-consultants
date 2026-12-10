@@ -23,16 +23,16 @@ export default function EternalHeartCareCenterPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Eternal Heart Care Center"
-        image="/Projects/EHCC/ehcc_banner.jpg"
+        image="/Projects/EHCC/ehcc_banner.webp"
         aspectRatio={1440 / 500}
       />
       <ProjectDetails
         info={projectInfo}
         description="Eternal Hospital, formerly known as Eternal Heart Care Centre and Research Institute (EHCC), is a multi-speciality healthcare facility in Jaipur. Shreshtha Consultants provided MEPF consultancy for the hospital, supporting the coordinated planning of critical building services across a demanding healthcare environment. The engineering design brings together essential systems that help support clinical operations, patient comfort, safety and dependable day-to-day functioning."
         images={[
-          "/Projects/EHCC/ehcc_1.jpg",
-          "/Projects/EHCC/ehcc_2.jpg",
-          "/Projects/EHCC/ehcc_3.jpg",
+          "/Projects/EHCC/ehcc_1.webp",
+          "/Projects/EHCC/ehcc_2.webp",
+          "/Projects/EHCC/ehcc_3.webp",
         ]}
       />
     </main>
