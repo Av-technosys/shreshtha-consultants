@@ -24,15 +24,15 @@ export default function SumHospitalPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="SUM Hospital"
-        image="/Projects/sum hospital/sum hospital_hero.png"
+        image="/Projects/sum hospital/sum hospital_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="SUM Hospital, part of SOA University, is one of Odisha's leading multispeciality institutions, combining advanced healthcare with education and research. Shreshtha Consultants delivered full MEP consultancy for the project, ensuring efficient air conditioning, reliable electrification, and robust utility systems that support both critical patient care and academic facilities."
         images={[
-          "/Projects/sum hospital/sum hospital_img1.png",
-          "/Projects/sum hospital/sum hospital_img2.jpeg",
-          "/Projects/sum hospital/sum hospital_img3.png"
+          "/Projects/sum hospital/sum hospital_img1.webp",
+          "/Projects/sum hospital/sum hospital_img2.webp",
+          "/Projects/sum hospital/sum hospital_img3.webp"
         ]}
       />
     </main>

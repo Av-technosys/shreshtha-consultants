@@ -24,14 +24,14 @@ export default function CityParkPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="City Park"
-        image="/Projects/ACL green/ACL green_hero.png"
+        image="/Projects/ACL green/ACL green_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="MEP consultancy for City Park, Jaipur. Sustainable plumbing & electrical design using STP-treated water for landscaping & pond circulation delivered by Shreshtha Consultants."
         images={[
-          "/Projects/ACL green/ACL green_img1.png",
-          "/Projects/ACL green/ACL green_img2.png"
+          "/Projects/ACL green/ACL green_img1.webp",
+          "/Projects/ACL green/ACL green_img2.webp"
         ]}
       />
     </main>

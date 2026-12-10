@@ -29,8 +29,8 @@ export default function MahimaEcovistaPage() {
         info={projectInfo}
         description="Mahima Ecovista is a residential apartment development in Jaipur by Mahima Group. Shreshtha Consultants provided MEPF consultancy, coordinating the building services required to support efficient and reliable day-to-day operations. A considered services strategy helps create a comfortable residential environment while supporting the long-term performance of the development."
         images={[
-          "/Projects/Mahima Ecovista/mahima_ecovista_1.png",
-          "/Projects/Mahima Ecovista/mahima_ecovista_2.png",
+          "/Projects/Mahima Ecovista/mahima_ecovista_1.webp",
+          "/Projects/Mahima Ecovista/mahima_ecovista_2.webp",
           "/Projects/Mahima Ecovista/mahima_ecovista_3.jpg",
         ]}
       />

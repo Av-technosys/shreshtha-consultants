@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ProjectImage } from "@/components/projects/project-image";
 import { Container } from "@/components/common/container";
 
 type SimpleProjectPageProps = {
@@ -18,7 +18,7 @@ export function SimpleProjectPage({
     <main className="min-h-screen bg-[#F7F6F2] text-[#101418]">
       <section className="relative flex min-h-[430px] items-end overflow-hidden bg-[#101418]">
         {image ? (
-          <Image src={image} alt={title} fill priority className="object-cover" />
+          <ProjectImage src={image} alt={title} fill sizes="100vw" preload className="object-cover" />
         ) : (
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_10%,rgba(237,41,103,0.22),transparent_34%),linear-gradient(135deg,#101418,#252a30)]" />
         )}

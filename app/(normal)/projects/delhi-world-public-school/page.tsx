@@ -24,14 +24,14 @@ export default function DwpsPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Delhi World Public School"
-        image="/Projects/dwps/dwps_hero.png"
+        image="/Projects/dwps/dwps_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="This is the product description. It provides a brief overview of the product's features, benefits, and uses. Add any necessary details here to inform users about the."
         images={[
-          "/Projects/dwps/dwps_img1.png",
-          "/Projects/dwps/dwps_img3.png"
+          "/Projects/dwps/dwps_img1.webp",
+          "/Projects/dwps/dwps_img3.webp"
         ]}
       />
     </main>

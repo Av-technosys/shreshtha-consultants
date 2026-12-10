@@ -23,13 +23,13 @@ export default function TheMonarchPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="The Monarch"
-        image="/Projects/The Monarch/the_monarch_banner.jpg"
+        image="/Projects/The Monarch/the_monarch_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="The Monarch is a contemporary development in Jaipur by Viraj Build Homes. Shreshtha Consultants provided MEPF consultancy, bringing together the project’s mechanical, electrical, plumbing and fire-protection services through a coordinated engineering design. The services strategy is developed to support the project’s architectural intent while delivering reliable performance and a refined experience for its users."
         images={[
-          "/Projects/The Monarch/the_monarch_banner.jpg",
+          "/Projects/The Monarch/the_monarch_banner.webp",
         ]}
       />
     </main>

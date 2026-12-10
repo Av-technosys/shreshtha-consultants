@@ -24,15 +24,15 @@ export default function WorldTradeParkPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="World Trade Park"
-        image="/Projects/world trade park/wtp-hero.png"
+        image="/Projects/world trade park/wtp-hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="World Trade Park (WTP) is one of Asia’s most iconic shopping destinations, renowned for its unique architecture and retail experience. Shreshtha Consultants delivered comprehensive MEP (Mechanical, Electrical, and Plumbing) consultancy to ensure seamless and sustainable operations for this landmark destination."
         images={[
-          "/Projects/world trade park/wtp-img1.png",
-          "/Projects/world trade park/wtp-img2.png",
-          "/Projects/world trade park/wtp-img3.jpeg"
+          "/Projects/world trade park/wtp-img1.webp",
+          "/Projects/world trade park/wtp-img2.webp",
+          "/Projects/world trade park/wtp-img3.webp"
         ]}
       />
     </main>

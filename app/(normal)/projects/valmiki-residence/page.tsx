@@ -23,15 +23,15 @@ export default function ValmikiResidencePage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Valmiki Residence"
-        image="/Projects/Valmiki Residence/valmiki_residence_banner.jpg"
+        image="/Projects/Valmiki Residence/valmiki_residence_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="Valmiki Residence is a large private luxury home in Jaipur, designed by Ar. Ronak Singhvi. Shreshtha Consultants provided MEPF consultancy, coordinating the mechanical, electrical, plumbing and fire-protection systems to respond to the specific needs of a high-end residence. The engineering is tailored to the home’s architecture and lifestyle requirements, ensuring essential services are thoughtfully integrated into the living experience."
         images={[
-          "/Projects/Valmiki Residence/valmiki_residence_1.jpg",
-          "/Projects/Valmiki Residence/valmiki_residence_2.jpg",
-          "/Projects/Valmiki Residence/valmiki_residence_3.jpg",
+          "/Projects/Valmiki Residence/valmiki_residence_1.webp",
+          "/Projects/Valmiki Residence/valmiki_residence_2.webp",
+          "/Projects/Valmiki Residence/valmiki_residence_3.webp",
         ]}
       />
     </main>

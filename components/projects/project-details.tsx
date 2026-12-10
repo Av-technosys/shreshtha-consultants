@@ -1,5 +1,5 @@
 import React from "react";
-import Image from "next/image";
+import { ProjectImage } from "@/components/projects/project-image";
 import Link from "next/link";
 import { Container } from "@/components/common/container";
 import { ResendForm } from "@/components/forms/resend-form";
@@ -64,10 +64,11 @@ export function ProjectDetails({
                       key={index}
                       className={`relative w-full ${images.length === 1 ? "aspect-[16/9] lg:aspect-[2/1]" : "aspect-[1.3] lg:h-[320px] lg:aspect-auto"} rounded-[16px] overflow-hidden`}
                     >
-                      <Image
+                      <ProjectImage
                         src={img}
                         alt={`Project image ${index + 1}`}
                         fill
+                        sizes={images.length === 1 ? "(max-width: 767px) 92vw, 65vw" : "(max-width: 639px) 92vw, (max-width: 767px) 46vw, 33vw"}
                         className="object-cover transition-transform duration-700 hover:scale-105"
                       />
                     </div>
@@ -76,10 +77,11 @@ export function ProjectDetails({
               )}
               {images.length > 2 && (
                 <div className="relative w-full aspect-[16/9] lg:aspect-[2/1] rounded-[16px] overflow-hidden">
-                  <Image
+                  <ProjectImage
                     src={images[2]}
                     alt={`Project image 3`}
                     fill
+                    sizes="(max-width: 767px) 92vw, 65vw"
                     className="object-cover transition-transform duration-700 hover:scale-105"
                   />
                 </div>

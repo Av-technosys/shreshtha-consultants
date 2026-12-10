@@ -24,14 +24,14 @@ export default function TheSkyBunglowsPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="The Sky Bungalows"
-        image="/Projects/kgk amulya/kgk amulya_hero.png"
+        image="/Projects/kgk amulya/kgk amulya_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="MEP consultancy for The Sky Bungalows, Jaipur. High-end air conditioning, electrification & water management for luxury residents delivered by Shreshtha Consultants."
         images={[
-          "/Projects/kgk amulya/kgk amulya_img1.png",
-          "/Projects/kgk amulya/kgk amulya_img2.png"
+          "/Projects/kgk amulya/kgk amulya_img1.webp",
+          "/Projects/kgk amulya/kgk amulya_img2.webp"
         ]}
       />
     </main>

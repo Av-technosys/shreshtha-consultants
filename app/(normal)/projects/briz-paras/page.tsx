@@ -23,13 +23,13 @@ export default function BrizParasPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Briz Paras"
-        image="/Projects/Brij Paras/briz_paras_banner.jpg"
+        image="/Projects/Brij Paras/briz_paras_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="Shreshtha Consultants provided MEPF consultancy for Briz Paras in Bhilwara, with architectural design by Ar. Sanjay Puri. The consultancy focused on coordinating the project’s mechanical, electrical, plumbing and fire-protection services as part of an integrated design approach. The engineering works alongside the architectural vision, helping bring the project’s spatial character and essential building systems together."
         images={[
-          "/Projects/Brij Paras/briz_paras_1.jpg",
+          "/Projects/Brij Paras/briz_paras_1.webp",
         ]}
       />
     </main>

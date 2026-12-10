@@ -22,15 +22,15 @@ export default function JaswantPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Jaswant Gargh School"
-        image="/Projects/jaswant gargh school/jaswant gargh school_hero.png"
+        image="/Projects/jaswant gargh school/jaswant gargh school_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="Jaswant Garh School is committed to quality education and holistic development. Shreshtha Consultants provided full MEP consultancy, integrating efficient electrical, HVAC, and plumbing systems to create a safe and supportive environment for learning and extracurricular growth."
         images={[
-          "/Projects/jaswant gargh school/jaswant gargh school_img1.png",
-          "/Projects/jaswant gargh school/jaswant gargh school_img2.png",
-          "/Projects/jaswant gargh school/jaswant gargh school_img3.png"
+          "/Projects/jaswant gargh school/jaswant gargh school_img1.webp",
+          "/Projects/jaswant gargh school/jaswant gargh school_img2.webp",
+          "/Projects/jaswant gargh school/jaswant gargh school_img3.webp"
         ]}
       />
     </main>

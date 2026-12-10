@@ -22,14 +22,14 @@ export default function TopTownPlazaPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Top Town Plaza"
-        image="/Projects/Top Town Plaza/top_town_plaza_banner.jpeg"
+        image="/Projects/Top Town Plaza/top_town_plaza_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="Top Town Plaza is a commercial office development designed to provide a functional workplace environment for businesses. Shreshtha Consultants provided MEPF consultancy and BIM support, bringing building-services design and digital coordination together. The focus is on integrating essential services in a way that supports occupant comfort, operational efficiency and clear coordination through the design process."
         images={[
-          "/Projects/Top Town Plaza/top_town_plaza_1.jpeg",
-          "/Projects/Top Town Plaza/top_town_plaza_2.png",
+          "/Projects/Top Town Plaza/top_town_plaza_1.webp",
+          "/Projects/Top Town Plaza/top_town_plaza_2.webp",
         ]}
       />
     </main>

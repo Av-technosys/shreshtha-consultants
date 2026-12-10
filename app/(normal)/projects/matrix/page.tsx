@@ -18,14 +18,14 @@ export default function MatrixPage() {
 
   return (
     <main className="min-h-screen bg-[#F7F6F2]">
-      <ProjectHero title="Matrix" image="/Projects/Matrix/matrix_banner.jpg" />
+      <ProjectHero title="Matrix" image="/Projects/Matrix/matrix_banner.webp" />
       <ProjectDetails
         info={projectInfo}
         description="Matrix is a contemporary commercial development designed to accommodate business and workplace activity. Shreshtha Consultants provided MEPF consultancy, coordinating mechanical, electrical, plumbing and fire-protection systems to support the building’s operational requirements. The focus is on creating a reliable and efficient services backbone that works discreetly behind a productive, comfortable commercial environment."
         images={[
-          "/Projects/Matrix/matrix_1.jpg",
-          "/Projects/Matrix/matrix_2.jpg",
-          "/Projects/Matrix/matrix_3.jpg",
+          "/Projects/Matrix/matrix_1.webp",
+          "/Projects/Matrix/matrix_2.webp",
+          "/Projects/Matrix/matrix_3.webp",
         ]}
       />
     </main>

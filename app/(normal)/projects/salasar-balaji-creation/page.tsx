@@ -22,13 +22,13 @@ export default function SalasarPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Salasar Balaji Creation"
-        image="/Projects/salasar balaji creation/salasar balaji creation_hero.png"
+        image="/Projects/salasar balaji creation/salasar balaji creation_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="Salasar Balaji, a name associated with trust and tradition, extends its presence into modern industrial operations. Shreshtha Consultants provided full MEP consultancy, including air conditioning systems with specialized recovery filters to extract gold and silver from wastewater. Our design integrated STP and ETP treatment, enabling recycled water to be reused in flushing and ensuring improved drainage throughout the facility. By merging efficiency with sustainability, we supported Salasar Balaji's transition into a future-ready industrial setup."
         images={[
-          "/Projects/salasar balaji creation/salasar balaji creation.png"
+          "/Projects/salasar balaji creation/salasar balaji creation.webp"
         ]}
       />
     </main>

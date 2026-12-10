@@ -22,15 +22,15 @@ export default function RambaghPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Hotel Rambagh Palace"
-        image="/Projects/hotel rambagh palace/rambagh_hero.png"
+        image="/Projects/hotel rambagh palace/rambagh_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="Once the residence of Jaipur's Maharaja, Rambagh Palace is today one of India's most celebrated luxury heritage hotels under the Taj group. With its regal architecture and royal ambience, it demanded discreet and efficient engineering support. Shreshtha Consultants contributed MEP solutions that maintained the palace's grandeur while integrating modern utilities for world-class hospitality."
         images={[
-          "/Projects/hotel rambagh palace/rambagh_img1.png",
-          "/Projects/hotel rambagh palace/rambagh_img2.png",
-          "/Projects/hotel rambagh palace/rambagh_img3.png"
+          "/Projects/hotel rambagh palace/rambagh_img1.webp",
+          "/Projects/hotel rambagh palace/rambagh_img2.webp",
+          "/Projects/hotel rambagh palace/rambagh_img3.webp"
         ]}
       />
     </main>

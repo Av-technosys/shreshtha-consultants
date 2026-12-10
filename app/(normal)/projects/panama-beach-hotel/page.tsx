@@ -22,14 +22,14 @@ export default function PanamaBeachHotelPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Panama Beach Hotel"
-        image="/Projects/Panama Beach Hotel/panama_beach_hotel_banner.png"
+        image="/Projects/Panama Beach Hotel/panama_beach_hotel_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="Panama Beach Hotel is a beachfront hospitality project in Panama City Beach, Florida, set along the Gulf Coast. Shreshtha Consultants provided MEPF consultancy for the resort, with an engineering approach shaped by the needs of a coastal hospitality destination. The building services are planned to support guest comfort, the reliable operation of hotel facilities and a relaxed beachfront experience."
         images={[
-          "/Projects/Panama Beach Hotel/panama_beach_hotel_1.png",
-          "/Projects/Panama Beach Hotel/panama_beach_hotel_2.png",
+          "/Projects/Panama Beach Hotel/panama_beach_hotel_1.webp",
+          "/Projects/Panama Beach Hotel/panama_beach_hotel_2.webp",
         ]}
       />
     </main>

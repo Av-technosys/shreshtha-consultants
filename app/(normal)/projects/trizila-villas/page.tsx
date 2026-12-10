@@ -22,13 +22,13 @@ export default function TrizilaVillasPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Trizila Villas"
-        image="/Projects/Trizila Villas/trizila_villas_banner.png"
+        image="/Projects/Trizila Villas/trizila_villas_banner.webp"
       />
       <ProjectDetails
         info={projectInfo}
         description="Trizila Villas is a luxury villa community in Dubai, bringing together private residences within a thoughtfully planned residential setting. Shreshtha Consultants provided MEPF and BIM consultancy, including the design coordination of external MEP infrastructure and landscape utility services. The work extends beyond the individual villas to the shared infrastructure that connects the development and supports its overall living environment."
         images={[
-          "/Projects/Trizila Villas/trizila_villas_1.png",
+          "/Projects/Trizila Villas/trizila_villas_1.webp",
         ]}
       />
     </main>

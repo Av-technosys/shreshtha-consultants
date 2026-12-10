@@ -24,15 +24,15 @@ export default function NarsiVillaPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Narsi Villa"
-        image="/Projects/narsi villa/narsi villa_hero.png"
+        image="/Projects/narsi villa/narsi villa_hero.webp"
       />
       <ProjectDetails 
         info={projectInfo}
         description="Narsi Villa is a premium residential property crafted for elegant living. Shreshtha Consultants provided complete MEP consultancy, ensuring modern comforts through efficient electrification, HVAC, plumbing, and safety systems integrated within its luxury design."
         images={[
-          "/Projects/narsi villa/narsi villa_img1.png",
-          "/Projects/narsi villa/narsi villa_img2.png",
-          "/Projects/narsi villa/narsi villa_img3.png"
+          "/Projects/narsi villa/narsi villa_img1.webp",
+          "/Projects/narsi villa/narsi villa_img2.webp",
+          "/Projects/narsi villa/narsi villa_img3.webp"
         ]}
       />
     </main>
