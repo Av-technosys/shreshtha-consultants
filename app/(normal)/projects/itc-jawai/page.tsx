@@ -24,7 +24,7 @@ export default function SuryagarhPage() {
         title="Itc jawai"
         image="/Projects/itc jawai/itc-jawai_hero.webp"
       />
-      <ProjectDetails 
+      <ProjectDetails    
         info={projectInfo}
         description="Nestled amidst the rugged landscapes of Rajasthan, ITC Jawai is a luxury retreat that blends sustainable hospitality with the region’s natural beauty. Shreshtha Consultants delivered MEP engineering solutions designed to support the resort’s premium guest experience, integrating efficient building services while preserving the architectural vision and ensuring long-term operational reliability. "
         images={[
