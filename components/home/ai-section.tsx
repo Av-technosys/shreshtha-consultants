@@ -13,7 +13,7 @@ export function AiSection() {
   }
 
   return (
-    <section className="relative overflow-hidden bg-[#101418] py-[110px] text-white after:absolute after:right-[-180px] after:top-[-180px] after:size-[520px] after:rounded-full after:bg-[radial-gradient(circle,rgb(237_41_103_/_0.16),transparent_70%)] max-[760px]:py-20">
+    <section id="ai-in-mep-design" className="relative overflow-hidden bg-[#101418] py-[110px] text-white after:absolute after:right-[-180px] after:top-[-180px] after:size-[520px] after:rounded-full after:bg-[radial-gradient(circle,rgb(237_41_103_/_0.16),transparent_70%)] max-[760px]:py-20">
       <Container className="relative z-[1] grid grid-cols-[1.05fr_0.95fr] items-center gap-[70px] max-[760px]:grid-cols-1 max-[760px]:gap-[38px]">
         <div>
           <div className="font-archivo flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.22em] text-white/55 before:h-0.5 before:w-[26px] before:bg-[#ed2967]">
@@ -28,7 +28,7 @@ export function AiSection() {
             <button
               type="button"
               className="font-archivo group inline-flex items-center justify-center gap-2.5 rounded-full bg-[#ed2967] px-7 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#101418]"
-            >
+            > 
               Read More <span className="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
             </button>
           </div>
