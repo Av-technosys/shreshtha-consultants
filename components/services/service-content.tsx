@@ -398,28 +398,70 @@ export const HVAC_SERVICE: ServiceContent = {
         }
     }
 ],
-    aboutTitle: "About our HVAC design service",
-    about: [{ text: (<>
-            <p>
-              ● Air conditioning and cooling systems
-              <br />
-              ● Copper piping and ducting layouts
-              <br />
-              ● Air exhaust and chiller plans
-              <br />
-              ● Comprehensive schematics
-              <br />
-              ● Precise bill of quantities
-              <br />
-              ● Expert product recommendations
-            </p>
-
-            <p>
-              We, at Shreshtha Consultant, blend expertise with cutting-edge
-              technology to deliver energy-efficient, high-performance HVAC
-              solutions tailored to each project&apos;s needs
-            </p>
-          </>) }],
+    aboutTitle: "HVAC Design Consultants for Efficient and Comfortable Buildings",
+    about: [
+        {
+            text: "An HVAC system does more than cool a building. It needs to maintain indoor comfort, provide adequate ventilation and operate efficiently over time. At Shreshtha Consultants, our MEP designers plan heating, ventilation and air-conditioning systems—from heat load calculations and equipment selection to ducting, chilled-water piping and ventilation layouts—according to the building’s requirements.",
+        },
+        {
+            title: "HVAC Design That Starts with Coordination",
+            text: <>
+                <p>HVAC problems often become visible during installation. A duct may clash with a structural beam, an indoor unit may have insufficient maintenance space, or a chilled-water pipe may interfere with electrical or plumbing services. These issues can lead to rerouting, ceiling changes and unnecessary delays.</p>
+                <p>We work to identify these issues early. Using coordinated BIM workflows, we check HVAC layouts against architectural, structural, electrical, plumbing and fire-fighting drawings. This helps identify potential clashes during the design stage rather than during construction.</p>
+            </>,
+        },
+        {
+            title: "Our HVAC Design Scope and Deliverables",
+            text: <>
+                <p>We provide detailed engineering documentation to support accurate HVAC planning and execution, including:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Design Basis Report (DBR):</strong> Design criteria, indoor and outdoor conditions, ventilation requirements and system selection.</li>
+                    <li><strong>Heat Load Calculations:</strong> Room-wise cooling load calculations to determine suitable HVAC equipment capacity.</li>
+                    <li><strong>Ducting Layouts:</strong> Supply, return and fresh-air duct routes, duct sizing, diffuser positions and dampers.</li>
+                    <li><strong>Chiller Plant Layouts:</strong> Chiller, pump, cooling tower and chilled-water piping arrangements, including equipment access and maintenance requirements.</li>
+                    <li><strong>Ventilation and Exhaust Layouts:</strong> Fresh-air and exhaust systems for toilets, kitchens, basements and other required areas.</li>
+                    <li><strong>HVAC BOQ and Product Recommendations:</strong> Equipment quantities, material specifications and suitable product recommendations aligned with the design.</li>
+                </ul>
+                <p>Each deliverable helps contractors understand equipment, routing and installation requirements before construction begins.</p>
+            </>,
+        },
+        {
+            title: "HVAC Design for Comfort and Building Performance",
+            text: <>
+                <p>A properly designed HVAC system depends on more than equipment capacity. Air distribution, fresh-air requirements, duct sizing and equipment placement all affect its performance.</p>
+                <p>Our designs are developed with reference to applicable project requirements and standards, including NBC 2016, ECBC and relevant ASHRAE guidelines, wherever applicable.</p>
+                <p>We also consider practical details such as ceiling space, equipment access, ventilation requirements and maintenance provisions to support reliable system operation over time.</p>
+            </>,
+        },
+        {
+            title: "HVAC Design for Different Building Types",
+            text: <>
+                <p>Every building has different cooling and ventilation requirements. We plan HVAC systems according to their usage and operational needs:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Hotels and Resorts:</strong> Guest room cooling, lobby air conditioning, kitchen ventilation and common-area comfort.</li>
+                    <li><strong>Commercial Offices:</strong> HVAC layouts for workspaces, meeting rooms, reception areas and shared facilities.</li>
+                    <li><strong>Retail Spaces and Malls:</strong> Cooling and ventilation for shops, corridors, food courts and large common areas.</li>
+                    <li><strong>Hospitals and Institutions:</strong> HVAC planning based on specific ventilation and indoor environmental requirements.</li>
+                    <li><strong>Industrial Buildings:</strong> Cooling, ventilation and exhaust arrangements based on equipment loads and operational activities.</li>
+                </ul>
+                <p>As experienced MEP consultants, we understand that an office&apos;s HVAC requirements differ from those of a hospital or factory. Each project needs a practical engineering approach based on its building layout and usage.</p>
+            </>,
+        },
+        {
+            title: "AI-Assisted HVAC Design and Automation",
+            text: <>
+                <p>We use in-house automation software to support MEP design activities and prepare detailed bills of quantities. This helps streamline repetitive tasks while allowing our engineers to focus on system planning, equipment selection and technical coordination.</p>
+                <p>Our approach supports:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Faster Design Revisions:</strong> Streamlining repetitive drawing and documentation activities.</li>
+                    <li><strong>BOQ Preparation:</strong> Quantity extraction to maintain better alignment between HVAC drawings and material schedules.</li>
+                    <li><strong>System Coordination:</strong> Reviewing duct routes and equipment positions alongside other building services.</li>
+                    <li><strong>Documentation Consistency:</strong> Organising design information and equipment requirements for review and execution.</li>
+                </ul>
+                <p>By combining engineering expertise with digital tools and automation, we aim to make the HVAC design process more organised and efficient.</p>
+            </>,
+        },
+    ],
     faqs: [
         {
             question: "What Does HVAC Design Include in a Building?",
@@ -770,24 +812,78 @@ export const FIRE_FIGHTING_SERVICE: ServiceContent = {
         }
     }
 ],
-    aboutTitle: "About our Fire Fighting design service",
-    about: [{ text: (<>
-            <p>
-              ● Fire sprinkler and hydrant system layouts
-              <br />
-              ● Fire alarm systems
-              <br />
-              ● Detailed BOQs
-              <br />
-              ● Expert product recommendations
-            </p>
-
-            <p>
-              Shreshtha Consultants delivers innovative, regulation-compliant
-              fire safety solutions that integrate seamlessly into building
-              systems for maximum protection.
-            </p>
-          </>) }],
+    aboutTitle: "Fire-Fighting Design Consultants for Safer, Code-Compliant Buildings",
+    about: [
+        {
+            text: "A fire protection system is only as effective as its planning. From detecting a fire to providing sufficient water pressure for firefighting, every component needs to work together. At Shreshtha Consultants, our MEP designers plan fire-fighting systems around the building layout, occupancy and safety requirements to help protect occupants and property.",
+        },
+        {
+            title: "Fire-Fighting Design That Starts Before Construction",
+            text: <>
+                <p>Fire protection problems often become visible during installation. A sprinkler pipe may conflict with an HVAC duct, a fire hydrant may not provide the required coverage, or a pump room may lack sufficient space for equipment. These issues can lead to design changes, installation delays and additional construction costs.</p>
+                <p>We work to identify these challenges early. Our engineers coordinate fire-fighting layouts with structural, electrical, plumbing and HVAC drawings to check equipment locations, pipe routes and system requirements before construction. This helps reduce potential clashes and unnecessary on-site modifications.</p>
+            </>,
+        },
+        {
+            title: "Our Fire-Fighting Design Scope and Deliverables",
+            text: <>
+                <p>We provide detailed engineering drawings and documentation to support fire protection planning and installation, including:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Design Basis Report (DBR):</strong> Design criteria based on building classification, occupancy, hazard category, fire-water requirements and applicable safety codes.</li>
+                    <li><strong>Fire Sprinkler Layouts:</strong> Sprinkler head locations, coverage areas, pipe routing, zone control valves and pipe sizing based on hydraulic calculations.</li>
+                    <li><strong>Fire Hydrant Layouts:</strong> Internal and external hydrants, yard hydrants, hose reels and fire brigade inlets for firefighting coverage.</li>
+                    <li><strong>Fire Pump Room and Tank Layouts:</strong> Fire-water storage tanks, pump room arrangements and positioning of main, jockey and diesel pumps.</li>
+                    <li><strong>Fire Extinguisher Layouts:</strong> Suitable extinguisher types and locations based on the fire risks in different building areas.</li>
+                    <li><strong>Fire Alarm Systems:</strong> Fire detection and alarm arrangements to support early warning and occupant safety.</li>
+                    <li><strong>Fire-Fighting BOQ and Product Recommendations:</strong> Equipment quantities, material specifications and suitable product recommendations for estimation and procurement.</li>
+                </ul>
+            </>,
+        },
+        {
+            title: "Code-Compliant Fire Protection Engineering",
+            text: <>
+                <p>Fire-fighting design must consider building occupancy, fire hazards, water supply and applicable safety regulations. Our designs are developed with reference to the National Building Code of India 2016, particularly Part 4 (Fire and Life Safety), relevant Indian Standards and applicable local fire authority requirements.</p>
+                <p>Important design considerations include:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>NBC 2016 Part 4:</strong> Fire and life safety provisions for different building occupancies.</li>
+                    <li><strong>IS 15105:</strong> Guidelines for the design and installation of fixed automatic sprinkler systems.</li>
+                    <li><strong>IS 2190:</strong> Selection, installation and maintenance of portable fire extinguishers.</li>
+                    <li><strong>Hydraulic Calculations:</strong> Assessment of water flow and pressure requirements for firefighting systems.</li>
+                    <li><strong>Fire-Water Storage:</strong> Planning tank capacity according to applicable project requirements.</li>
+                    <li><strong>Equipment Selection:</strong> Identifying suitable pumps, valves, sprinklers and firefighting equipment.</li>
+                </ul>
+                <p>Considering these requirements during design helps address potential compliance issues and supports a reliable fire protection system.</p>
+            </>,
+        },
+        {
+            title: "Fire-Fighting Design for Different Building Types",
+            text: <>
+                <p>Every building has different fire protection requirements depending on its occupancy, layout and potential fire hazards. We plan systems according to the specific needs of each project.</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Hotels and Resorts:</strong> Sprinkler coverage, hydrant networks, fire alarm systems and protection for guest rooms and common areas.</li>
+                    <li><strong>Commercial Offices:</strong> Fire detection, sprinkler layouts, hydrant systems and protection for electrical and service areas.</li>
+                    <li><strong>Retail Spaces and Malls:</strong> Fire protection for large public areas, food courts, retail outlets and high-occupancy spaces.</li>
+                    <li><strong>Hospitals and Institutions:</strong> Fire safety arrangements considering occupant movement, evacuation requirements and specialised areas.</li>
+                    <li><strong>Factories and Industrial Buildings:</strong> Fire protection planning based on operational activities, stored materials and specific fire hazards.</li>
+                </ul>
+                <p>As experienced MEP consultants, we understand that fire protection cannot follow a one-size-fits-all approach. Each building needs a design based on its use, layout and applicable safety requirements.</p>
+            </>,
+        },
+        {
+            title: "AI-Assisted Fire-Fighting Design and Automation",
+            text: <>
+                <p>We use in-house automation tools to support MEP design activities and BOQ preparation. These tools streamline repetitive drafting and quantity-related tasks, allowing our engineers to focus on technical decisions, hydraulic calculations and coordination.</p>
+                <p>Our approach supports:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Faster Drawing Revisions:</strong> Streamlining repetitive drafting activities.</li>
+                    <li><strong>BOQ Preparation:</strong> Quantity extraction to maintain better alignment between drawings and material schedules.</li>
+                    <li><strong>Design Coordination:</strong> Using coordinated BIM workflows to identify potential clashes with other building services.</li>
+                    <li><strong>Compliance Review:</strong> Reviewing design criteria and applicable fire safety requirements during the design process.</li>
+                </ul>
+                <p>By combining engineering expertise with automation, we aim to improve documentation consistency and make the design process more efficient.</p>
+            </>,
+        },
+    ],
     faqs: [
         { question: "What Does a Fire-Fighting System Include in a Building?", answer: (<><p>{"A fire-fighting system includes equipment and installations designed to detect, control and help extinguish fires inside a building."}</p><p>{"Common components include:"}</p><ul className="list-disc space-y-1 pl-6"><li>{"Fire sprinkler systems."}</li><li>{"Fire hydrant systems."}</li><li>{"Fire alarm and detection systems."}</li><li>{"Fire pumps and water storage tanks."}</li><li>{"Fire extinguishers and hose reels."}</li></ul></>) },
         { question: "What Is the Difference Between a Fire Sprinkler and a Fire Hydrant System?", answer: (<><p>{"Both systems help control fires, but they work differently."}</p><div className="overflow-x-auto"><table className="w-full min-w-[480px] border-collapse text-left"><thead><tr><th scope="col" className="border-b border-[#e3e0d8] px-3 py-3 font-bold">Fire Sprinkler System</th><th scope="col" className="border-b border-[#e3e0d8] px-3 py-3 font-bold">Fire Hydrant System</th></tr></thead><tbody><tr><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Uses automatic sprinkler heads."}</td><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Uses hydrant outlets and hose connections."}</td></tr><tr><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Activates when exposed to sufficient heat."}</td><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Requires manual operation."}</td></tr><tr><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Controls or suppresses fires near the affected area."}</td><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Provides water for firefighting operations."}</td></tr><tr><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Commonly installed in ceilings."}</td><td className="border-b border-[#e3e0d8] px-3 py-3 align-top">{"Installed at designated locations inside or outside buildings."}</td></tr></tbody></table></div></>) },
@@ -879,27 +975,77 @@ export const SAFETY_SECURITY_SERVICE: ServiceContent = {
             }
         }
     ],
-    aboutTitle: "About our Safety and Security design service",
-    about: [{ text: (<>
-            <p>
-              ● CCTV wiring
-              <br />
-              ● WiFi wiring
-              <br />
-              ● Telephone wiring
-              <br />
-              ● Data wiring
-              <br />
-              ● Accurate BOQs
-              <br />
-              ● Expert product recommendations
-            </p>
-
-            <p>
-              Shreshtha Consultants delivers tailored, reliable solutions to
-              safeguard modern structures.
-            </p>
-          </>) }],
+    aboutTitle: "Safety and Security Design Consultants for Smarter, More Secure Buildings",
+    about: [
+        {
+            text: "A building needs more than strong doors and security personnel to stay protected. It needs properly planned surveillance, controlled access and reliable communication systems. At Shreshtha Consultants, we design integrated safety and security systems covering CCTV, access control, structured cabling and public address systems to help monitor spaces and manage building security.",
+        },
+        {
+            title: "Safety and Security Design That Starts Before Construction",
+            text: <>
+                <p>Security problems often appear during installation. A CCTV camera may have a blocked view, network cables may not reach the equipment rack, or access control wiring may be missing at a restricted entrance. These issues can lead to additional cabling, drilling and changes to finished interiors.</p>
+                <p>We work to prevent this through early design coordination. Our engineers plan camera locations, cable routes, network racks and access control points while checking them against architectural, electrical and other MEP drawings. This helps identify potential installation issues before construction begins.</p>
+            </>,
+        },
+        {
+            title: "Our Safety and Security Design Scope and Deliverables",
+            text: <>
+                <p>We provide detailed engineering drawings and documentation to support the planning and execution of building security and communication systems, including:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Design Basis Report (DBR):</strong> Security design criteria, including secured areas, camera locations, access control points and network requirements.</li>
+                    <li><strong>CCTV Wiring Layouts:</strong> Camera positions, fields of view, cable routing, power provisions and connections to the Network Video Recorder (NVR).</li>
+                    <li><strong>Data and Telephone Wiring:</strong> Data outlets, telephone points, structured cabling routes, network racks and switch locations.</li>
+                    <li><strong>Wi-Fi Wiring Layouts:</strong> Access point locations and network cabling for wireless connectivity throughout the building.</li>
+                    <li><strong>Access Control Layouts:</strong> Card readers, electronic door locks, controlled entry points and boom barriers.</li>
+                    <li><strong>Public Address (PA) System Layouts:</strong> Speaker locations, PA zones and amplifier requirements for announcements and communication.</li>
+                </ul>
+            </>,
+        },
+        {
+            title: "Coordinated Safety and Security System Design",
+            text: <>
+                <p>Security systems involve multiple components that need to work together. CCTV cameras require suitable viewing angles and network connections, access control systems need properly planned wiring, and communication systems require adequate network infrastructure.</p>
+                <p>Our design approach considers these requirements together rather than treating each system separately.</p>
+                <p>Important planning considerations include:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Camera Coverage:</strong> Selecting suitable camera locations to reduce blind spots and improve surveillance coverage.</li>
+                    <li><strong>Network Infrastructure:</strong> Planning structured cabling, network racks and switch capacity for reliable connectivity.</li>
+                    <li><strong>Access Management:</strong> Identifying controlled entry points, card readers and electronic locking requirements.</li>
+                    <li><strong>Communication Planning:</strong> Arranging speakers and PA zones according to the building layout.</li>
+                    <li><strong>BIM-Based MEP Coordination:</strong> Using coordinated BIM workflows to check cable routes, camera positions and equipment against architectural, electrical and other building service layouts.</li>
+                </ul>
+                <p>This coordinated approach helps avoid installation conflicts and makes future maintenance and system expansion easier.</p>
+            </>,
+        },
+        {
+            title: "Safety and Security Design for Different Building Types",
+            text: <>
+                <p>Every building has different security requirements depending on its size, occupancy and daily activities. We plan systems according to the specific needs of each project:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Hotels and Resorts:</strong> CCTV coverage for entrances, reception areas, parking and common spaces, along with access control and communication systems.</li>
+                    <li><strong>Commercial Offices:</strong> Surveillance, controlled entry points, structured data cabling and network infrastructure.</li>
+                    <li><strong>Retail Spaces and Malls:</strong> Camera coverage for retail areas, corridors, entrances, parking spaces and service zones.</li>
+                    <li><strong>Hospitals and Institutions:</strong> Surveillance and controlled access for important areas, along with data and communication infrastructure.</li>
+                    <li><strong>Industrial Buildings:</strong> Security monitoring for large gates, restricted areas, storage facilities and operational spaces.</li>
+                </ul>
+                <p>As experienced MEP consultants, we understand that a hotel&apos;s security requirements differ from those of an industrial facility. Each project needs a practical design based on its layout, access requirements and future usage.</p>
+            </>,
+        },
+        {
+            title: "AI-Assisted Safety and Security Design and Automation",
+            text: <>
+                <p>We use in-house software to support MEP design activities and prepare detailed bills of quantities. This helps streamline repetitive tasks while allowing our engineers to focus on system planning, equipment selection and technical coordination.</p>
+                <p>Our approach supports:</p>
+                <ul className="list-disc space-y-1 pl-6">
+                    <li><strong>Faster Design Revisions:</strong> Streamlining repetitive drawing and documentation activities.</li>
+                    <li><strong>BOQ Preparation:</strong> Quantity extraction to maintain better alignment between drawings and material schedules.</li>
+                    <li><strong>System Coordination:</strong> Planning camera locations, network routes and equipment positions alongside building services.</li>
+                    <li><strong>Documentation Consistency:</strong> Organising design information and equipment requirements for review and execution.</li>
+                </ul>
+                <p>By combining engineering expertise with automation, we aim to make the design process more organised and efficient.</p>
+            </>,
+        },
+    ],
     faqs: [
         {
             question: "What Does a Safety and Security System Include in a Building?",
