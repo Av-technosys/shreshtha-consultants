@@ -6,9 +6,9 @@ import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
 
 export const metadata = {
-  title: "Professional MEP Consultants in Chennai | Shreshtha Consultants",
+  title: "MEP Consultants in Chennai | MEP Design | Shreshtha",
   description:
-    "Top-tier MEP consulting services in Chennai. Mechanical (HVAC), electrical, plumbing, firefighting, and BIM engineering solutions for coastal climatic conditions, commercial, and industrial facilities.",
+    "MEP design in Chennai for heat, humidity and monsoon conditions: HVAC, electrical, plumbing, firefighting and BIM coordination.",
   alternates: {
     canonical: "https://www.shreshthaconsultants.com/location/chennai",
   },
@@ -358,7 +358,7 @@ export default function ChennaiLocationPage() {
               OUR MEP SERVICES IN CHENNAI
             </div>
             <h2 className="font-archivo mb-4 text-[30px] sm:text-[38px] md:text-[46px] font-bold leading-[1.1] tracking-[-0.03em] text-[#101418]">
-              MEP Consulting Services in Chennai
+              MEP Design Company in Chennai
             </h2>
             <p className="font-inter text-[16px] leading-[1.8] text-[#5c6570] mb-8">
               We provide comprehensive building services engineering tailored
