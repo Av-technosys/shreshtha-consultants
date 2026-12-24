@@ -19,19 +19,11 @@ export function AiSection() {
           <div className="font-archivo flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.22em] text-white/55 before:h-0.5 before:w-[26px] before:bg-[#ed2967]">
             In-house Technology
           </div>
-          <h2 className="font-archivo my-[22px] mb-[34px] text-[30px] md:text-[46px] font-bold leading-[1.06] tracking-[-0.03em]">
+          <h2 className="font-archivo mt-[22px] text-[30px] md:text-[46px] font-bold leading-[1.06] tracking-[-0.03em]">
             AI software built to{" "}
             <em className="not-italic text-[#ed2967]">reduce errors, cut costs,</em>{" "}
             and maximize design efficiency.
           </h2>
-          <div>
-            <button
-              type="button"
-              className="font-archivo group inline-flex items-center justify-center gap-2.5 rounded-full bg-[#ed2967] px-7 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#101418]"
-            > 
-              Read More <span className="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
-            </button>
-          </div>
         </div>
 
         <div

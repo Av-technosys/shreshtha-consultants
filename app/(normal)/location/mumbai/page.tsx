@@ -6,9 +6,9 @@ import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
 
 export const metadata = {
-  title: "Professional MEP Consultants in Mumbai | Shreshtha Consultants",
+  title: "MEP & HVAC Consultants in Mumbai | Shreshtha",
   description:
-    "Top-tier MEP consulting services in Mumbai. Shreshtha Consultants provides expert solutions for mechanical, electrical, and plumbing engineering projects.",
+    "MEP and HVAC consultants in Mumbai for offices, high-rise homes and hospitals, with electrical, plumbing, fire and BIM design.",
   alternates: {
     canonical: "https://www.shreshthaconsultants.com/location/mumbai",
   },

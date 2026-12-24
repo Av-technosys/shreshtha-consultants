@@ -6,9 +6,9 @@ import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
 
 export const metadata = {
-  title: "Best MEP Consulting Services in Delhi | Shreshtha Consultants",
+  title: "MEP & HVAC Consultants in Delhi NCR | Shreshtha",
   description:
-    "Top-tier MEP consulting services in Delhi. Shreshtha Consultants provides expert solutions for mechanical, electrical, and plumbing engineering projects.",
+    "MEP and HVAC consultants for Delhi, Gurugram and Noida projects. Electrical, plumbing, fire and BIM design for all building types.",
   alternates: {
     canonical: "https://www.shreshthaconsultants.com/location/delhi",
   },
@@ -25,8 +25,8 @@ const STATS = [
 const MEP_SERVICES_TILES = [
   {
     num: "01",
-    title: "HVAC Design and Consulting",
-    desc: "Comfort, air quality, and energy efficiency, designed for Delhi's extreme climate. Services include load calculations, system selection, VRV/VRF, chilled water and DX systems, ventilation, and smoke management.",
+    title: "HVAC Consultants in Delhi NCR",
+    desc: "Shreshtha Consultants designs HVAC systems for projects in Delhi, Gurugram and Noida, including load calculations, VRV/VRF, chilled water, ventilation and smoke management, coordinated with electrical, plumbing and fire design.",
   },
   {
     num: "02",
@@ -394,7 +394,7 @@ export default function DelhiLocationPage() {
               {MEP_SERVICES_TILES.map((tile, idx) => (
                 <div
                   key={tile.num}
-                  className={`bg-white border border-[#e3e0d8] rounded-[18px] sm:rounded-[20px] p-5 sm:p-6 shadow-[0_8px_30px_rgb(0_0_0_/_0.04)] transition-all duration-300 hover:border-[#101418] hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0_0_0_/_0.08)] flex flex-col justify-start ${
+                  className={`bg-white border border-[#e3e0d8] rounded-[18px] sm:rounded-[20px] p-5 sm:p-6 shadow-[0_8px_30px_rgb(0_0_0_/_0.04)] transition-[transform,border-color,box-shadow] duration-200 hover:border-[#101418] hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0_0_0_/_0.08)] flex flex-col justify-start ${
                     idx === 6 ? "sm:col-span-2" : ""
                   }`}
                 >
@@ -423,7 +423,7 @@ export default function DelhiLocationPage() {
                 {INDUSTRIES_WE_SERVE.map((ind, idx) => (
                   <span
                     key={idx}
-                    className="font-archivo text-[13px] sm:text-[13.5px] font-medium border border-white/10 px-5 py-3 rounded-full text-white/90 bg-white/5 backdrop-blur-sm transition-all duration-300 hover:border-white/30 hover:bg-white hover:text-[#142436]"
+                    className="font-archivo text-[13px] sm:text-[13.5px] font-medium border border-white/10 px-5 py-3 rounded-full text-white/90 bg-white/5 transition-colors duration-200 hover:border-white/30 hover:bg-white hover:text-[#142436]"
                   >
                     {ind}
                   </span>
@@ -455,7 +455,7 @@ export default function DelhiLocationPage() {
             {DESIGN_PROCESS.map((proc) => (
               <div
                 key={proc.step}
-                className="bg-[#f7f6f2] rounded-[22px] p-6 sm:p-7 flex flex-col justify-between shadow-[0_8px_30px_rgb(0_0_0_/_0.04)] border border-[#e3e0d8] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0_0_0_/_0.08)] hover:border-[#101418]"
+                className="bg-[#f7f6f2] rounded-[22px] p-6 sm:p-7 flex flex-col justify-between shadow-[0_8px_30px_rgb(0_0_0_/_0.04)] border border-[#e3e0d8] transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0_0_0_/_0.08)] hover:border-[#101418]"
               >
                 <div>
                   <div className="font-archivo text-[11px] sm:text-[12px] font-bold text-[#ed2967] tracking-[0.1em] mb-2.5">
@@ -494,7 +494,7 @@ export default function DelhiLocationPage() {
             {TESTIMONIALS.map((t, idx) => (
               <div
                 key={idx}
-                className="w-[82%] sm:w-[360px] md:w-auto shrink-0 snap-start bg-white border border-[#e3e0d8] rounded-[24px] p-6 sm:p-8 flex flex-col justify-between shadow-[0_8px_30px_rgb(0_0_0_/_0.04)] hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0_0_0_/_0.08)] transition-all duration-300"
+                className="w-[82%] sm:w-[360px] md:w-auto shrink-0 snap-start bg-white border border-[#e3e0d8] rounded-[24px] p-6 sm:p-8 flex flex-col justify-between shadow-[0_8px_30px_rgb(0_0_0_/_0.04)] hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0_0_0_/_0.08)] transition-[transform,box-shadow] duration-200"
               >
                 <div>
                   {/* Star Rating */}
@@ -551,11 +551,11 @@ export default function DelhiLocationPage() {
             {FAQS.map((faq, idx) => (
               <details
                 key={idx}
-                className="group rounded-[20px] border border-[#e3e0d8] bg-white transition-all duration-300 open:shadow-[0_8px_30px_rgb(0_0_0_/_0.04)]"
+                className="group rounded-[20px] border border-[#e3e0d8] bg-white transition-shadow duration-200 open:shadow-[0_8px_30px_rgb(0_0_0_/_0.04)]"
               >
                 <summary className="font-archivo flex cursor-pointer list-none items-center justify-between gap-4 p-5 sm:p-6 text-[15px] sm:text-[16px] font-bold text-[#101418] outline-none transition-colors hover:text-[#ed2967] group-open:text-[#ed2967] [&::-webkit-details-marker]:hidden">
                   <span className="leading-snug">{faq.q}</span>
-                  <span className="grid size-8 shrink-0 place-items-center rounded-full bg-[#f7f6f2] text-[#101418] transition-all duration-300 group-open:rotate-180 group-open:bg-[#101418] group-open:text-white">
+                  <span className="grid size-8 shrink-0 place-items-center rounded-full bg-[#f7f6f2] text-[#101418] transition-[transform,background-color,color] duration-200 group-open:rotate-180 group-open:bg-[#101418] group-open:text-white">
                     <ChevronDown className="w-4 h-4" />
                   </span>
                 </summary>

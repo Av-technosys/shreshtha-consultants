@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AiSection } from "@/components/home/ai-section";
 import { HeroSection } from "@/components/home/hero-section";
+import { LocationsSection } from "@/components/home/locations-section";
 import { ProjectsSection } from "@/components/home/projects-section";
 import { ProposalSection } from "@/components/home/proposal-section";
 import { ServicesSection } from "@/components/home/services-section";
@@ -9,9 +10,9 @@ import { TestimonialsSection } from "@/components/home/testimonials-section";
 import { TrustSection } from "@/components/home/trust-section";
 
 export const metadata: Metadata = {
-  title: "Shreshtha Consultants – AI-Driven MEP Design Consultants in India",
+  title: "MEP Consultants & MEP Design Company in India | Shreshtha",
   description:
-    "We are trusted MEP consultants in India offering HVAC, electrical, plumbing & firefighting design with AI-powered drawings and BIM coordination. Request a proposal.",
+    "MEP consultancy services across India: HVAC, electrical, plumbing and firefighting design with BIM coordination for all building types.",
   alternates: {
     canonical: "https://www.shreshthaconsultants.com/",
   },
@@ -28,6 +29,7 @@ export default function Home() {
       <ProposalSection />
       <ProjectsSection />
       <TestimonialsSection />
+      <LocationsSection />
     </main>
   );
 }
