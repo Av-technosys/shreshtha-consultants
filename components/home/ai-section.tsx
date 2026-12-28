@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { Maximize2 } from "lucide-react";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 
 export function AiSection() {
@@ -30,7 +31,7 @@ export function AiSection() {
           ref={videoWrapRef}
           className="relative aspect-[16/10.5] overflow-hidden rounded-[18px] border border-white/15 bg-black"
         >
-          <video className="size-full object-cover" src="/Home/AI-Video.mp4" muted loop playsInline autoPlay preload="metadata" />
+          <video className="size-full object-cover" src={imageUrl("/Home/AI-Video.mp4")} muted loop playsInline autoPlay preload="metadata" />
           <button
             type="button"
             aria-label="Open video fullscreen"
