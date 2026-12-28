@@ -6,6 +6,7 @@ import { ChevronRight, FileText, LayoutDashboard, Plus } from "lucide-react";
 import { LogoutButton } from "@/components/admin/logout-button";
 import { requireAdmin } from "@/helpers/admin/auth";
 import { getAdminBlogs } from "@/helpers/admin/blogs";
+import { imageUrl } from "@/lib/image-url";
 
 export const dynamic = "force-dynamic";
 
@@ -22,7 +23,7 @@ export default async function AdminPage() {
         <div>
           <div className="flex items-center gap-3">
             <span className="grid size-12 place-items-center rounded-lg bg-white">
-              <Image src="/Common/logo.png" alt="Shreshtha Consultants Logo" width={34} height={34} priority className="size-[34px]" />
+              <Image src={imageUrl("/Common/logo.png")} alt="Shreshtha Consultants Logo" width={34} height={34} priority className="size-[34px]" />
             </span>
             <div>
               <p className="font-archivo text-lg font-semibold leading-none">Shreshtha</p>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -24,14 +25,14 @@ export default function NimsPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="NIMS Medical University"
-        image="/Projects/jims/jims_hero.webp"
+        image={imageUrl("/Projects/jims/jims_hero.webp")}
       />
       <ProjectDetails 
         info={projectInfo}
         description="MEP consultancy for NIMS, Jaipur. Reliable power, climate control & safety systems for a multispeciality hospital and academic campus delivered by Shreshtha Consultants."
         images={[
-          "/Projects/jims/jims_img1.webp",
-          "/Projects/jims/jims_img2.webp"
+          imageUrl("/Projects/jims/jims_img1.webp"),
+          imageUrl("/Projects/jims/jims_img2.webp")
         ]}
       />
     </main>

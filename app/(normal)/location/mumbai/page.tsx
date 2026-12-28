@@ -4,6 +4,7 @@ import { Container } from "@/components/common/container";
 import { TrustSection } from "@/components/home/trust-section";
 import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "MEP & HVAC Consultants in Mumbai | Shreshtha",
@@ -27,7 +28,7 @@ const WHY_WORK_ROWS = [
     num: "01",
     title: "Expertise in Engineering with Proven Experience",
     desc: "Our engineering team is built on years of experience in the industry and our unique combination of talent and AI technology.",
-    img: "/location/mumbai/work_with_us-img1.jpg",
+    img: imageUrl("/location/mumbai/work_with_us-img1.jpg"),
     alt: "Engineering Expertise",
     rev: false,
   },
@@ -35,7 +36,7 @@ const WHY_WORK_ROWS = [
     num: "02",
     title: "Future-Focused & Energy-Saving Solutions",
     desc: "We provide designs for energy-saving solutions and future-focused systems.",
-    img: "/location/mumbai/work_with_us-img2.jpg",
+    img: imageUrl("/location/mumbai/work_with_us-img2.jpg"),
     alt: "Future-Focused & Energy-Saving Solutions",
     rev: true,
   },
@@ -43,7 +44,7 @@ const WHY_WORK_ROWS = [
     num: "03",
     title: "Perfectly Coordinated",
     desc: "Our advanced technology, such as BIM, ensures no conflicts during the construction process.",
-    img: "/location/mumbai/work_with_us-img3.jpg",
+    img: imageUrl("/location/mumbai/work_with_us-img3.jpg"),
     alt: "Perfectly Coordinated",
     rev: false,
   },
@@ -51,7 +52,7 @@ const WHY_WORK_ROWS = [
     num: "04",
     title: "Adherence to Compliance Regulations",
     desc: "We follow all the regulations set forth by the Municipal Corporation of Mumbai, DCR standards, NBC, IS, and fire norms.",
-    img: "/location/mumbai/work_with_us-img4.png",
+    img: imageUrl("/location/mumbai/work_with_us-img4.png"),
     alt: "Adherence to Compliance Regulations",
     rev: true,
   },

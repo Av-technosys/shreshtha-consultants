@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FileText, LayoutDashboard } from "lucide-react";
 import { LogoutButton } from "@/components/admin/logout-button";
 import { requireAdmin } from "@/helpers/admin/auth";
+import { imageUrl } from "@/lib/image-url";
 
 export async function AdminShell({
   children,
@@ -16,7 +17,7 @@ export async function AdminShell({
         <div>
           <div className="flex items-center gap-3">
             <span className="grid size-12 place-items-center rounded-lg bg-white">
-              <img src="/Common/logo.png" alt="Shreshtha Consultants Logo" className="size-[34px]" />
+              <img src={imageUrl("/Common/logo.png")} alt="Shreshtha Consultants Logo" className="size-[34px]" />
             </span>
             <div>
               <p className="font-archivo text-lg font-semibold leading-none">Shreshtha</p>

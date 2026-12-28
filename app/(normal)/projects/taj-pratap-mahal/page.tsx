@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -24,14 +25,14 @@ export default function TajPratapMahalPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="Taj Pratap Mahal"
-        image="/Projects/hotel suryagarh palace/Suryagargh_hero.webp"
+        image={imageUrl("/Projects/hotel suryagarh palace/Suryagargh_hero.webp")}
       />
       <ProjectDetails 
         info={projectInfo}
         description="MEP consultancy for Taj Pratap Mahal, Pushkar, Rajasthan. A 125,000 sq. ft heritage-style property with robust electrical, HVAC & plumbing design delivered by Shreshtha Consultants."
         images={[
-          "/Projects/hotel suryagarh palace/Suryagarh_img1.webp",
-          "/Projects/hotel suryagarh palace/Suryagarh_img2.webp"
+          imageUrl("/Projects/hotel suryagarh palace/Suryagarh_img1.webp"),
+          imageUrl("/Projects/hotel suryagarh palace/Suryagarh_img2.webp")
         ]}
       />
     </main>

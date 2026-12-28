@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { getPublishedBlogs, type AdminBlog } from "@/helpers/admin/blogs";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   title: "Shreshtha Consultants Blog – Insights on MEP & Building Design",
@@ -101,8 +102,8 @@ function BlogCard({ post, priority }: { post: AdminBlog; priority: boolean }) {
 }
 
 function getImageSrc(image: string) {
-  if (image.startsWith("/") || image.startsWith("http") || image.startsWith("data:")) return image;
-  return "/blogcover.png";
+  if (image !== "/blogcover.png" && (image.startsWith("/") || image.startsWith("http") || image.startsWith("data:"))) return image;
+  return imageUrl("/blogcover.png");
 }
 
 function formatDate(date: string) {

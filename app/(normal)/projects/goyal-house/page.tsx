@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -24,15 +25,15 @@ export default function GoyalHousePage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Goyal House"
-        image="/Projects/goyal house/goyal house_hero.webp"
+        image={imageUrl("/Projects/goyal house/goyal house_hero.webp")}
       />
       <ProjectDetails
         info={projectInfo}
         description="Goyal House is a landmark residence and community space blending heritage with modern living. Shreshtha Consultants delivered full MEP consultancy, integrating reliable electrical, HVAC, and plumbing systems that supported both daily living and social gatherings."
         images={[
-          "/Projects/goyal house/goyal house_img1.webp",
-          "/Projects/goyal house/goyal house_img2.webp",
-          "/Projects/goyal house/goyal house_img3.webp",
+          imageUrl("/Projects/goyal house/goyal house_img1.webp"),
+          imageUrl("/Projects/goyal house/goyal house_img2.webp"),
+          imageUrl("/Projects/goyal house/goyal house_img3.webp"),
         ]}
       />
     </main>

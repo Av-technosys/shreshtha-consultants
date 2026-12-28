@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -23,15 +24,15 @@ export default function PoddarInstitutePage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Poddar Institute"
-        image="/Projects/Poddar Institute/poddar_institute_banner.webp"
+        image={imageUrl("/Projects/Poddar Institute/poddar_institute_banner.webp")}
       />
       <ProjectDetails
         info={projectInfo}
         description="Poddar Institute is an institutional development in Jaipur. Shreshtha Consultants provided MEPF consultancy, focusing on the coordination of essential building services to support the institute’s functional and operational requirements. The engineering approach is centred on creating a dependable environment for learning, research and everyday campus activity."
         images={[
-          "/Projects/Poddar Institute/poddar_institute_1.webp",
-          "/Projects/Poddar Institute/poddar_institute_2.webp",
-          "/Projects/Poddar Institute/poddar_institute_3.webp",
+          imageUrl("/Projects/Poddar Institute/poddar_institute_1.webp"),
+          imageUrl("/Projects/Poddar Institute/poddar_institute_2.webp"),
+          imageUrl("/Projects/Poddar Institute/poddar_institute_3.webp"),
         ]}
       />
     </main>

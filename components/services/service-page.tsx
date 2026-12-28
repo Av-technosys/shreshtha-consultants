@@ -6,6 +6,7 @@ import { Container } from "@/components/common/container";
 import { ResendForm } from "@/components/forms/resend-form";
 import { ServiceTabs } from "@/components/services/service-tabs";
 import type { ServiceContent } from "@/components/services/service-content";
+import { imageUrl } from "@/lib/image-url";
 
 const heading = "font-archivo text-[30px] font-bold leading-[1.1] tracking-[-0.03em] md:text-[46px]";
 const paragraph = "text-[16px] leading-[1.8] text-[#5c6570]";
@@ -20,9 +21,9 @@ const services = [
   { title: "BIM", href: "/bim" },
 ];
 const projects = [
-  { title: "Hotel Rambagh Palace", category: "Hospitality · Jaipur", image: "/Projects/hotel rambagh palace/rambagh_hero.webp", href: "/projects/hotel-rambagh-palace" },
-  { title: "ITC Jawai", category: "Hospitality · Rajasthan", image: "/Projects/itc jawai/itc-jawai_hero.webp", href: "/projects/itc-jawai" },
-  { title: "World Trade Park", category: "Commercial · Jaipur", image: "/Projects/world trade park/wtp-hero.webp", href: "/projects/world-trade-park" },
+  { title: "Hotel Rambagh Palace", category: "Hospitality · Jaipur", image: imageUrl("/Projects/hotel rambagh palace/rambagh_hero.webp"), href: "/projects/hotel-rambagh-palace" },
+  { title: "ITC Jawai", category: "Hospitality · Rajasthan", image: imageUrl("/Projects/itc jawai/itc-jawai_hero.webp"), href: "/projects/itc-jawai" },
+  { title: "World Trade Park", category: "Commercial · Jaipur", image: imageUrl("/Projects/world trade park/wtp-hero.webp"), href: "/projects/world-trade-park" },
 ];
 
 function Kicker({ children, dark = false }: { children: ReactNode; dark?: boolean }) {

@@ -10,15 +10,16 @@ import {
   CarouselItem,
   type CarouselApi,
 } from "@/components/ui/carousel";
+import { imageUrl } from "@/lib/image-url";
 
 
 const heroImages = [
-  { src: "/Home/grid01.png", alt: "Hotel Rambagh Palace" },
-  { src: "/Home/grid02.png", alt: "Rambagh Palace interior" },
-  { src: "/Home/grid03.png", alt: "Shreshtha project" },
-  { src: "/Home/grid04.png", alt: "Shreshtha project" },
-  { src: "/Home/grid06.png", alt: "Shreshtha project" },
-  { src: "/Home/grid07.png", alt: "Shreshtha project" },
+  { src: imageUrl("/Home/grid01.png"), alt: "Hotel Rambagh Palace" },
+  { src: imageUrl("/Home/grid02.png"), alt: "Rambagh Palace interior" },
+  { src: imageUrl("/Home/grid03.png"), alt: "Shreshtha project" },
+  { src: imageUrl("/Home/grid04.png"), alt: "Shreshtha project" },
+  { src: imageUrl("/Home/grid06.png"), alt: "Shreshtha project" },
+  { src: imageUrl("/Home/grid07.png"), alt: "Shreshtha project" },
 ];
 
 export function HeroSection() {

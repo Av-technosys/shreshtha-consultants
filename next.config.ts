@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
+const cloudFrontUrl = process.env.NEXT_PUBLIC_CLOUDFRONT_URL?.replace(/\/+$/, "");
+
 const nextConfig: NextConfig = {
+  env: {
+    NEXT_PUBLIC_IMAGE_BASE_URL: cloudFrontUrl ? `${cloudFrontUrl}/public/shreshthaconsultants` : "",
+  },
   images: {
     unoptimized: true,
   },

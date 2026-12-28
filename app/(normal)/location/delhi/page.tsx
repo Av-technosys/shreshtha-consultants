@@ -4,6 +4,7 @@ import { Container } from "@/components/common/container";
 import { TrustSection } from "@/components/home/trust-section";
 import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "MEP & HVAC Consultants in Delhi NCR | Shreshtha",
@@ -108,7 +109,7 @@ const WHY_WORK_ROWS = [
     num: "01",
     title: "Proven Expertise",
     desc: "With years of experience in Delhi NCR, we understand local codes, authority requirements, and construction practices, enabling faster approvals and smoother execution.",
-    img: "/location/delhi/consultants-delhi1.png",
+    img: imageUrl("/location/delhi/consultants-delhi1.png"),
     alt: "Proven Expertise in Delhi NCR",
     rev: false,
   },
@@ -116,7 +117,7 @@ const WHY_WORK_ROWS = [
     num: "02",
     title: "Integrated Design Approach",
     desc: "Our coordinated MEP designs minimize clashes, reduce rework, and improve construction efficiency.",
-    img: "/location/delhi/consultants-delhi2.jpg",
+    img: imageUrl("/location/delhi/consultants-delhi2.jpg"),
     alt: "Integrated Design Approach",
     rev: true,
   },
@@ -124,7 +125,7 @@ const WHY_WORK_ROWS = [
     num: "03",
     title: "Energy-Efficient Solutions",
     desc: "We emphasize sustainable design strategies that reduce operating costs and enhance long-term building performance.",
-    img: "/location/delhi/consultants-delhi3.jpg",
+    img: imageUrl("/location/delhi/consultants-delhi3.jpg"),
     alt: "Energy-Efficient Solutions",
     rev: false,
   },
@@ -132,7 +133,7 @@ const WHY_WORK_ROWS = [
     num: "04",
     title: "Compliance & Quality Assurance",
     desc: "All designs adhere to NBC, IS codes, international standards, and project-specific requirements.",
-    img: "/location/delhi/consultants-delhi4.jpeg",
+    img: imageUrl("/location/delhi/consultants-delhi4.jpeg"),
     alt: "Compliance & Quality Assurance",
     rev: true,
   },
@@ -140,7 +141,7 @@ const WHY_WORK_ROWS = [
     num: "05",
     title: "Client-Centric Approach",
     desc: "We work closely with clients, architects, and project teams to deliver customized solutions aligned with project goals.",
-    img: "/location/delhi/consultants-delhi5.jpg",
+    img: imageUrl("/location/delhi/consultants-delhi5.jpg"),
     alt: "Client-Centric Approach",
     rev: false,
   },

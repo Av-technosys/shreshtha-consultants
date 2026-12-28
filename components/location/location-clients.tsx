@@ -3,10 +3,11 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 const LOGOS = Array.from({ length: 18 }).map((_, i) => ({
   id: i + 1,
-  src: `/Home/clients/logo-${i + 1}.png`,
+  src: imageUrl(`/Home/clients/logo-${i + 1}.png`),
   alt: `Client Logo ${i + 1}`,
 }));
 

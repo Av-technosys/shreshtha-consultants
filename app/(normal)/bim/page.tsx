@@ -4,13 +4,14 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Container } from "@/components/common/container";
 import { ResendForm } from "@/components/forms/resend-form";
+import { imageUrl } from "@/lib/image-url";
 
 const HeroSection = () => {
   return (
     <section className="relative w-full flex items-center bg-[#0f1418] overflow-hidden min-h-[100vh]">
       <div className="absolute inset-0 z-0">
         <img
-          src="/bim/hero-pic.png"
+          src={imageUrl("/bim/hero-pic.png")}
           alt="BIM 3D Model"
           className="absolute right-0 bottom-0 w-full md:w-[85%] h-full object-cover object-right-bottom opacity-50 md:opacity-60"
         />
@@ -90,7 +91,7 @@ const TypesOfBimSection = () => {
             >
               <div className="bg-white rounded-[24px] p-[16px] shadow-[0_4px_20px_rgba(0,0,0,0.02)] border border-[#eee] flex items-center justify-center">
                 <img
-                  src="/bim/3DModeling.png"
+                  src={imageUrl("/bim/3DModeling.png")}
                   alt="3D BIM Modeling"
                   className="w-full max-h-[340px] object-contain"
                 />
@@ -110,7 +111,7 @@ const TypesOfBimSection = () => {
             >
               <div className="bg-white w-full max-w-[460px] aspect-[4/3] rounded-[24px] p-[20px] shadow-[0_4px_20px_rgba(0,0,0,0.02)] border border-[#eee] flex items-center justify-center ml-[20px] md:ml-[60px]">
                 <img
-                  src="/bim/ClashCoordination.png"
+                  src={imageUrl("/bim/ClashCoordination.png")}
                   alt="Clash Detection & Coordination"
                   className="w-full h-full object-cover rounded-[12px]"
                 />
@@ -169,7 +170,7 @@ const TypesOfBimSection = () => {
             >
               <div className="bg-white rounded-[24px] p-[16px] shadow-[0_4px_20px_rgba(0,0,0,0.02)] border border-[#eee] flex items-center justify-center">
                 <img
-                  src="/bim/BOQBIM.png"
+                  src={imageUrl("/bim/BOQBIM.png")}
                   alt="4D & 5D Scheduling & Costing"
                   className="w-full max-h-[340px] object-contain"
                 />
@@ -189,7 +190,7 @@ const TypesOfBimSection = () => {
             >
               <div className="bg-white w-full max-w-[460px] aspect-[4/3] rounded-[24px] p-[20px] shadow-[0_4px_20px_rgba(0,0,0,0.02)] border border-[#eee] flex items-center justify-center ml-[20px] md:ml-[60px]">
                 <img
-                  src="/bim/Shopdrawing.png"
+                  src={imageUrl("/bim/Shopdrawing.png")}
                   alt="BIM Consulting & Strategy"
                   className="w-full h-full object-cover rounded-[12px]"
                 />
@@ -248,7 +249,7 @@ const TypesOfBimSection = () => {
             >
               <div className="rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.06)] overflow-hidden flex items-center justify-center w-full">
                 <img
-                  src="/bim/DigitalTwin.png"
+                  src={imageUrl("/bim/DigitalTwin.png")}
                   alt="Digital Twin"
                   className="w-full h-auto object-cover"
                 />
@@ -268,7 +269,7 @@ const TypesOfBimSection = () => {
             >
               <div className="rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.06)] overflow-hidden flex items-center justify-center w-full">
                 <img
-                  src="/bim/ScantoBIM.png"
+                  src={imageUrl("/bim/ScantoBIM.png")}
                   alt="ScantoBIM"
                   className="w-full h-auto object-cover"
                 />

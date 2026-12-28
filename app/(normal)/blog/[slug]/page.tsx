@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { CalendarDays, UserRound } from "lucide-react";
 import { getPublishedBlogBySlug } from "@/helpers/admin/blogs";
 import { BlogFaq } from "@/components/blog-faq";
+import { imageUrl } from "@/lib/image-url";
 
 type BlogSlugPageProps = {
   params: Promise<{ slug: string }>;
@@ -271,10 +272,9 @@ function formatDate(date: string) {
 
 function getImageSrc(image: string) {
   if (
-    image.startsWith("/") ||
-    image.startsWith("http") ||
-    image.startsWith("data:")
+    image !== "/blogcover.png" &&
+    (image.startsWith("/") || image.startsWith("http") || image.startsWith("data:"))
   )
     return image;
-  return "/blogcover.png";
+  return imageUrl("/blogcover.png");
 }

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { IconBrandFacebook, IconBrandInstagram, IconBrandLinkedin } from "@tabler/icons-react";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 const services = [
   { label: "Electrical", href: "/electrical" },
@@ -153,7 +154,7 @@ function LogoMark() {
   return (
     <span className="grid size-12 place-items-center rounded-lg bg-white">
       <Image
-        src="/Common/logo.png"
+        src={imageUrl("/Common/logo.png")}
         alt="Shreshtha Consultants Logo"
         width={34}
         height={34}

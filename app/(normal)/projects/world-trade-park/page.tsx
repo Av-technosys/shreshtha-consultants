@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -24,15 +25,15 @@ export default function WorldTradeParkPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="World Trade Park"
-        image="/Projects/world trade park/wtp-hero.webp"
+        image={imageUrl("/Projects/world trade park/wtp-hero.webp")}
       />
       <ProjectDetails 
         info={projectInfo}
         description="World Trade Park (WTP) is one of Asia’s most iconic shopping destinations, renowned for its unique architecture and retail experience. Shreshtha Consultants delivered comprehensive MEP (Mechanical, Electrical, and Plumbing) consultancy to ensure seamless and sustainable operations for this landmark destination."
         images={[
-          "/Projects/world trade park/wtp-img1.webp",
-          "/Projects/world trade park/wtp-img2.webp",
-          "/Projects/world trade park/wtp-img3.webp"
+          imageUrl("/Projects/world trade park/wtp-img1.webp"),
+          imageUrl("/Projects/world trade park/wtp-img2.webp"),
+          imageUrl("/Projects/world trade park/wtp-img3.webp")
         ]}
       />
     </main>

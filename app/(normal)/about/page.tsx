@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Container } from "@/components/common/container";
 import { TimelineMarker } from "@/components/about/timeline-marker";
 import { TimelineProgress } from "@/components/about/timeline-progress";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   title: "About Shreshtha Consultants – MEP Experts in India Since 1997",
@@ -59,41 +60,41 @@ const panels: Panel[] = [
 ];
 
 const milestones: Milestone[] = [
-  ["1997", "A journey marked by innovation, impact, and over two decades of engineering excellence.", "/About/milestone1.png"],
-  ["2000", "Designed and executed air conditioning systems for the iconic Rambagh Palace.", "/About/milestone2.png"],
-  ["2006", "Delivered MEP design for World Trade Park, one of India's largest malls.", "/About/milestone3.png"],
-  ["2007", "Led the renovation of Umaid Bhawan Palace, preserving heritage with modern systems.", "/About/milestone4.png"],
-  ["2008", "A journey marked by innovation, impact, and over two decades of engineering excellence.", "/About/milestone5.png"],
-  ["2013", "Expanded operations to metro cities across India.", "/About/milestone6.png"],
-  ["2020", "Launched the first-ever AI tool for MEP design in India.", "/About/milestone7.png"],
-  ["2021", "Set up full-fledged offices in Mumbai and Delhi.", "/About/milestone8.png"],
-  ["2023", "Collaborated with Sanjay Puri Architects on the Narsi Villa project.", "/About/milestone9.png"],
-  ["2025", "Achieved a major milestone: 50+ team members strong.", "/About/milestone10.png"],
+  ["1997", "A journey marked by innovation, impact, and over two decades of engineering excellence.", imageUrl("/About/milestone1.png")],
+  ["2000", "Designed and executed air conditioning systems for the iconic Rambagh Palace.", imageUrl("/About/milestone2.png")],
+  ["2006", "Delivered MEP design for World Trade Park, one of India's largest malls.", imageUrl("/About/milestone3.png")],
+  ["2007", "Led the renovation of Umaid Bhawan Palace, preserving heritage with modern systems.", imageUrl("/About/milestone4.png")],
+  ["2008", "A journey marked by innovation, impact, and over two decades of engineering excellence.", imageUrl("/About/milestone5.png")],
+  ["2013", "Expanded operations to metro cities across India.", imageUrl("/About/milestone6.png")],
+  ["2020", "Launched the first-ever AI tool for MEP design in India.", imageUrl("/About/milestone7.png")],
+  ["2021", "Set up full-fledged offices in Mumbai and Delhi.", imageUrl("/About/milestone8.png")],
+  ["2023", "Collaborated with Sanjay Puri Architects on the Narsi Villa project.", imageUrl("/About/milestone9.png")],
+  ["2025", "Achieved a major milestone: 50+ team members strong.", imageUrl("/About/milestone10.png")],
 ];
 
 const founders: Person[] = [
-  ["Sudhir Mathur", "Founder", "/About/founder1.png"],
-  ["Shreshtha Mathur", "Executive Director", "/About/founder2.png"],
-  ["Rushil Mathur", "Co-Founder", "/About/founder3.png"],
-  ["Dharmendra Sharma", "Director & Head of HVAC", "/About/founder4.png"],
+  ["Sudhir Mathur", "Founder", imageUrl("/About/founder1.png")],
+  ["Shreshtha Mathur", "Executive Director", imageUrl("/About/founder2.png")],
+  ["Rushil Mathur", "Co-Founder", imageUrl("/About/founder3.png")],
+  ["Dharmendra Sharma", "Director & Head of HVAC", imageUrl("/About/founder4.png")],
 ];
 
 const team: Person[] = [
-  ["Rajesh Prajapat", "Sr. Design Engineer", "/About/team1.png"],
-  ["Rohit Saini", "Design Engineer", "/About/team2.png"],
-  ["Waseem Noor", "Sr. Design Engineer", "/About/team3.png"],
-  ["Devendar Singh", "Design Engineer", "/About/team4.png"],
-  ["Vishal Kumawat", "Design Engineer", "/About/team5.png"],
-  ["Jitendar K. Sharma", "Design Engineer", "/About/team6.png"],
-  ["Shivpal Singh", "Design Engineer", "/About/team7.png"],
-  ["Rajesh Pawar", "Design Engineer", "/About/team8.png"],
+  ["Rajesh Prajapat", "Sr. Design Engineer", imageUrl("/About/team1.png")],
+  ["Rohit Saini", "Design Engineer", imageUrl("/About/team2.png")],
+  ["Waseem Noor", "Sr. Design Engineer", imageUrl("/About/team3.png")],
+  ["Devendar Singh", "Design Engineer", imageUrl("/About/team4.png")],
+  ["Vishal Kumawat", "Design Engineer", imageUrl("/About/team5.png")],
+  ["Jitendar K. Sharma", "Design Engineer", imageUrl("/About/team6.png")],
+  ["Shivpal Singh", "Design Engineer", imageUrl("/About/team7.png")],
+  ["Rajesh Pawar", "Design Engineer", imageUrl("/About/team8.png")],
 ];
 
 const associations = [
-  "/About/association1.png",
-  "/About/association2.png",
-  "/About/association3.png",
-  "/About/association4.png",
+  imageUrl("/About/association1.png"),
+  imageUrl("/About/association2.png"),
+  imageUrl("/About/association3.png"),
+  imageUrl("/About/association4.png"),
 ];
 
 export default function AboutPage() {
@@ -120,7 +121,7 @@ export default function AboutPage() {
           <div className="relative max-[900px]:max-w-[620px]">
             <div className="aspect-[4/4.2] overflow-hidden rounded-[18px] max-[900px]:aspect-[4/3.6] max-[520px]:aspect-[4/4.15]">
               <Image
-                src="/About/hero.png"
+                src={imageUrl("/About/hero.png")}
                 alt="Shreshtha Consultants About"
                 width={860}
                 height={904}

@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import React from "react";
 import { Container } from "@/components/common/container";
 import { ResendForm } from "@/components/forms/resend-form";
+import { imageUrl } from "@/lib/image-url";
 
 const HeroSection = () => (
   <section className="pt-[60px] md:pt-[120px] pb-[60px]">
@@ -41,7 +42,7 @@ const HeroBanner = () => (
           initial={{ scale: 1.05 }}
           animate={{ scale: 1 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
-          src="/career/careers-hero.png"
+          src={imageUrl("/career/careers-hero.png")}
           alt="Engineers at work on MEP design"
           className="w-full h-[320px] md:h-auto object-cover block"
         />
@@ -55,21 +56,21 @@ const tiles = [
     n: "01",
     title: "To experience AI-driven MEP solutions",
     text: "At Shreshtha Consultancy, we combine engineering excellence with Artificial Intelligence to generate optimal MEP designs that ensure faster site execution, enhanced efficiency, and reduced project costs. Our AI-driven approach transforms innovation into intelligent engineering, delivering sustainable and future-ready solutions.",
-    img: "/career/tile-1.png",
+    img: imageUrl("/career/tile-1.png"),
     label: "Life at Shreshtha",
   },
   {
     n: "02",
     title: "To work on big complex and iconic projects",
     text: "At Shreshtha Consultancy, you'll gain hands-on exposure to large-scale and technically challenging projects across hospitality, residential, and commercial developments. From concept design to site execution, you'll be part of projects that shape skylines and set industry benchmarks.",
-    img: "/career/tile-2.jpg",
+    img: imageUrl("/career/tile-2.jpg"),
     label: "Design in Action",
   },
   {
     n: "03",
     title: "To work with best people in MEP",
     text: "At Shreshtha Consultancy, you'll work alongside some of the finest minds in MEP engineering. Our team-driven environment emphasizes practical design, strong fundamentals, and continuous learning to build industry ready professionals.",
-    img: "/career/tile-3.jpg",
+    img: imageUrl("/career/tile-3.jpg"),
     label: "On Site",
   },
 ];
@@ -267,7 +268,7 @@ const ApplySection = () => (
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            src="/career/contact-img.png"
+            src={imageUrl("/career/contact-img.png")}
             alt="Contact image"
             className="absolute inset-0 w-full h-full object-cover mix-blend-multiply"
           />

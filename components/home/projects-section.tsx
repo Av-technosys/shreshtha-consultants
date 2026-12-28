@@ -2,43 +2,44 @@ import { ProjectImage } from "@/components/projects/project-image";
 import Link from "next/link";
 import { Maximize2 } from "lucide-react";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 
 const projects = [
   {
     title: "Hotel Rambagh Palace",
     meta: "Jaipur · 100 Rooms · Taj Group",
-    src: "/Projects/rambagh.webp",
+    src: imageUrl("/Projects/rambagh.webp"),
     href: "/projects/hotel-rambagh-palace",
   },
   {
     title: "ITC Jawai",
     meta: "Jaipur · 125,000 sq.ft",
-    src: "/Projects/ITC jawai.webp",
+    src: imageUrl("/Projects/ITC jawai.webp"),
     href: "/projects/itc-jawai",
   },
   {
     title: "Nokha Library",
     meta: "Rajasthan · 25,000 sq.ft",
-    src: "/Projects/Nokha.webp",
+    src: imageUrl("/Projects/Nokha.webp"),
     href: "/projects/nokha-library",
   },
   {
     title: "Goyal Residence",
     meta: "Jaipur · 20,000 sq.ft",
-    src: "/Projects/GoyalResidence.webp",
+    src: imageUrl("/Projects/GoyalResidence.webp"),
     href: "/projects/goyal-house",
   },
   {
     title: "Savio Factory",
     meta: "Jaipur · 30,000 sq.ft",
-    src: "/Projects/SavioFactory.webp",
+    src: imageUrl("/Projects/SavioFactory.webp"),
     href: "/projects/savio-factory",
   },
   {
     title: "World Trade Park",
     meta: "Jaipur",
-    src: "/Projects/WorldTradePark.webp",
+    src: imageUrl("/Projects/WorldTradePark.webp"),
     href: "/projects/world-trade-park",
   },
 ];
