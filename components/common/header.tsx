@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 const navItems = [
   { label: "About", href: "/about" },
@@ -238,7 +239,7 @@ export function Header() {
 function LogoMark() {
   return (
     <Image
-      src="/Common/logo.png"
+      src={imageUrl("/Common/logo.png")}
       alt="Shreshtha Consultants Logo"
       width={36}
       height={36}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo, Inter, Poppins } from "next/font/google";
 import "./globals.css";
+import { imageUrl } from "@/lib/image-url";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -21,13 +22,15 @@ const poppins = Poppins({
   display: "swap",
 });
 
+const faviconUrl = imageUrl("/favicon.png");
+
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Shreshtha Consultants",
   url: "https://www.shreshthaconsultants.com/",
-  logo: "https://www.shreshthaconsultants.com/Common/logo.png",
-  image: "https://www.shreshthaconsultants.com/Common/logo.png",
+  logo: imageUrl("/Common/logo.png"),
+  image: imageUrl("/Common/logo.png"),
   description:
     "AI-driven MEP design consultants offering HVAC, electrical, plumbing, firefighting, and BIM coordination.",
   telephone: "+91-9799858301",
@@ -57,9 +60,9 @@ export const metadata: Metadata = {
     google: "S14O5fom4ecWx5qUmfBUmJBZBSo75vd_QVz_wUCmXJk",
   },
   icons: {
-    icon: "/Common/logo.png",
-    shortcut: "/Common/logo.png",
-    apple: "/Common/logo.png",
+    icon: faviconUrl,
+    shortcut: faviconUrl,
+    apple: faviconUrl,
   },
   openGraph: {
     siteName: "Shreshtha Consultants",
@@ -68,7 +71,7 @@ export const metadata: Metadata = {
     url: "https://www.shreshthaconsultants.com",
     images: [
       {
-        url: "/Common/logo.png",
+        url: imageUrl("/Common/logo.png"),
         width: 800,
         height: 600,
         alt: "Shreshtha Consultants Logo",
@@ -77,7 +80,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/Common/logo.png"],
+    images: [imageUrl("/Common/logo.png")],
   },
 };
 

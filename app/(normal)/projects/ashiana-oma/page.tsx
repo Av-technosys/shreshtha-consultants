@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -21,14 +22,14 @@ export default function AshianaOmaPage() {
 
   return (
     <main className="min-h-screen bg-[#F7F6F2]">
-      <ProjectHero title="Ashiana OMA" image="/Projects/Ashiana OMA/ashiana_oma_banner.webp" />
+      <ProjectHero title="Ashiana OMA" image={imageUrl("/Projects/Ashiana OMA/ashiana_oma_banner.webp")} />
       <ProjectDetails
         info={projectInfo}
         description="Ashiana OMA is a premium residential community by Ashiana Housing in Jaipur, planned around spacious homes, landscaped open spaces and a range of lifestyle and wellness amenities. Shreshtha Consultants provided MEPF consultancy to integrate the building services required for comfortable and efficient residential living. The project’s emphasis on openness, greenery and community life is supported by carefully coordinated engineering systems that work in the background of the resident experience."
         images={[
-          "/Projects/Ashiana OMA/ashiana_oma_1.webp",
-          "/Projects/Ashiana OMA/ashiana_oma_2.webp",
-          "/Projects/Ashiana OMA/ashiana_oma_3.webp",
+          imageUrl("/Projects/Ashiana OMA/ashiana_oma_1.webp"),
+          imageUrl("/Projects/Ashiana OMA/ashiana_oma_2.webp"),
+          imageUrl("/Projects/Ashiana OMA/ashiana_oma_3.webp"),
         ]}
       />
     </main>

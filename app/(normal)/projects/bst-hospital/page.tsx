@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -24,15 +25,15 @@ export default function BstPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="BST Hospital"
-        image="/Projects/bst/bst_hero.webp"
+        image={imageUrl("/Projects/bst/bst_hero.webp")}
       />
       <ProjectDetails 
         info={projectInfo}
         description="BST Hospital is a growing healthcare facility in Jaipur, committed to affordable and reliable patient care. Shreshtha Consultants executed full MEP consultancy, delivering modern HVAC solutions, optimized electrification, and safety systems tailored for hospitals, ensuring uninterrupted services and patient comfort."
         images={[
-          "/Projects/bst/bst_img1.webp",
-          "/Projects/bst/bst_img2.webp",
-          "/Projects/bst/bst_img3.webp"
+          imageUrl("/Projects/bst/bst_img1.webp"),
+          imageUrl("/Projects/bst/bst_img2.webp"),
+          imageUrl("/Projects/bst/bst_img3.webp")
         ]}
       />
     </main>

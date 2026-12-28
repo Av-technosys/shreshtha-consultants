@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { Container } from "@/components/common/container";
 import { ResendForm } from "@/components/forms/resend-form";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   title: "AI-Powered MEP Design Consultants | Shreshtha Consultants",
@@ -67,10 +68,10 @@ const faqs = [
 ];
 
 const teamMembers = [
-  { name: "Rajesh Prajapat", role: "Sr. Design Engineer", image: "/About/team1.png" },
-  { name: "Rohit Saini", role: "Design Engineer", image: "/About/team2.png" },
-  { name: "Waseem Noor", role: "Sr. Design Engineer", image: "/About/team3.png" },
-  { name: "Devendar Singh", role: "Design Engineer", image: "/About/team4.png" },
+  { name: "Rajesh Prajapat", role: "Sr. Design Engineer", image: imageUrl("/About/team1.png") },
+  { name: "Rohit Saini", role: "Design Engineer", image: imageUrl("/About/team2.png") },
+  { name: "Waseem Noor", role: "Sr. Design Engineer", image: imageUrl("/About/team3.png") },
+  { name: "Devendar Singh", role: "Design Engineer", image: imageUrl("/About/team4.png") },
 ];
 
 function Kicker({ children, light = false }: { children: React.ReactNode; light?: boolean }) {

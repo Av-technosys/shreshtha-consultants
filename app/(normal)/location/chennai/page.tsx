@@ -4,6 +4,7 @@ import { Container } from "@/components/common/container";
 import { TrustSection } from "@/components/home/trust-section";
 import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "MEP Consultants in Chennai | MEP Design | Shreshtha",
@@ -27,7 +28,7 @@ const WHY_WORK_ROWS = [
     num: "01",
     title: "MEP engineering expert team",
     desc: "Team of domain experts in HVAC, electrical design, water engineering, and fire-safety compliance.",
-    img: "/location/chennai/card1-img.jpg",
+    img: imageUrl("/location/chennai/card1-img.jpg"),
     alt: "MEP engineering expert team",
     rev: false,
   },
@@ -35,7 +36,7 @@ const WHY_WORK_ROWS = [
     num: "02",
     title: "Domain expertise with industry projects",
     desc: "We have approx. 5000+ completed projects all across India in varied industries requiring interdisciplinary collaboration.",
-    img: "/location/chennai/card2-img.JPG",
+    img: imageUrl("/location/chennai/card2-img.JPG"),
     alt: "Domain expertise with industry projects",
     rev: true,
   },
@@ -43,7 +44,7 @@ const WHY_WORK_ROWS = [
     num: "03",
     title: "Compliance and safety assurances",
     desc: "Our projects are based on CMDA standards, NBC, IS code compliance, and fire department norms.",
-    img: "/location/chennai/card3-img.jpeg",
+    img: imageUrl("/location/chennai/card3-img.jpeg"),
     alt: "Compliance and safety assurances",
     rev: false,
   },

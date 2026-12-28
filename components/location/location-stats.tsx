@@ -1,34 +1,35 @@
 import React from "react";
 import Image from "next/image";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 const STATS = [
   {
-    icon: "/location/completed-icon.png",
+    icon: imageUrl("/location/completed-icon.png"),
     number: "2,000",
     suffix: "+",
     label: "PROJECTS\nCOMPLETED",
   },
   {
-    icon: "/location/sqft-icon.png",
+    icon: imageUrl("/location/sqft-icon.png"),
     number: "200M",
     suffix: "+",
     label: "SQ.FT AREAS\nWORKED",
   },
   {
-    icon: "/location/badge-icon.png",
+    icon: imageUrl("/location/badge-icon.png"),
     number: "30",
     suffix: "+",
     label: "YEARS OF\nEXPERIENCE",
   },
   {
-    icon: "/location/client-server-icon.png",
+    icon: imageUrl("/location/client-server-icon.png"),
     number: "400",
     suffix: "+",
     label: "CLIENTS\nSERVED",
   },
   {
-    icon: "/location/team-icon.png",
+    icon: imageUrl("/location/team-icon.png"),
     number: "100",
     suffix: "+",
     label: "TEAM SIZE",

@@ -2,6 +2,7 @@ import { ServiceHero } from "@/components/services/service-hero";
 import { ServiceDeliverables } from "@/components/services/service-deliverables";
 import { ServiceCrossLinks } from "@/components/services/service-cross-links";
 import { ServiceCTA } from "@/components/services/service-cta";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "Shreshtha Consultants – BOQ (Bill of Quantities) Services India",
@@ -17,13 +18,13 @@ const BOQ_DELIVERABLES = [
     title: "Plumbing BOQ",
     description:
       "Detailed plumbing BOQ stating the quality and quantity of pipes, fixtures, water faucets, etc. required at optimum cost.",
-    imageSrc: "/Services/Boq/designdel1.png",
+    imageSrc: imageUrl("/Services/Boq/designdel1.png"),
   },
   {
     title: "Electrical BOQ",
     description:
       "Detailed electrical BOQ stating the quality and quantity of conduits, sockets, light fixtures etc. required at optimum cost.",
-    imageSrc: "/Services/Boq/designdel2.png",
+    imageSrc: imageUrl("/Services/Boq/designdel2.png"),
   },
 ];
 
@@ -55,7 +56,7 @@ export default function BOQPage() {
             2016 standards and optimized project costs.
           </p>
         }
-        imageSrc="/Services/Boq/herobg.png"
+        imageSrc={imageUrl("/Services/Boq/herobg.png")}
         imageAlt="Bill of Quantities (BOQ) services — Shreshtha Consultants"
         ctaText="Request Proposal"
         ctaLink="/contact-us#form"

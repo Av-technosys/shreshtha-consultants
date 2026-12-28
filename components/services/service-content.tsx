@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { imageUrl } from "@/lib/image-url";
 export type ServiceDeliverable = {
     title: string;
     description?: string;
@@ -61,7 +62,7 @@ export const ELECTRICAL_SERVICE: ServiceContent = {
     deliverables: [
         {
             "title": "Design Basis Report (DBR)",
-            "imageSrc": "/Services/Electrical/designdel4.png",
+            "imageSrc": imageUrl("/Services/Electrical/designdel4.png"),
             "description": "Establishes the foundation for the entire electrical design. It outlines the project's electrical requirements, connected load, maximum demand, power supply arrangements, backup provisions and applicable design criteria and codes.",
             "tags": [
                 "Load assumptions",
@@ -77,7 +78,7 @@ export const ELECTRICAL_SERVICE: ServiceContent = {
                 "Power Distribution",
                 "Switching & Controls"
             ],
-            "imageSrc": "/Services/Electrical/designdel1.png"
+            "imageSrc": imageUrl("/Services/Electrical/designdel1.png")
         },
         {
             "title": "Conduiting layouts",
@@ -87,7 +88,7 @@ export const ELECTRICAL_SERVICE: ServiceContent = {
                 "Cable Pathways",
                 "Service Coordination"
             ],
-            "imageSrc": "/Services/Electrical/designdel2.png"
+            "imageSrc": imageUrl("/Services/Electrical/designdel2.png")
         },
         {
             "title": "Distribution Board & Panel Single Line Diagrams (SLDs)",
@@ -98,11 +99,11 @@ export const ELECTRICAL_SERVICE: ServiceContent = {
                 "Circuit Distribution",
                 "Load Allocation"
             ],
-            "imageSrc": "/Services/Electrical/designdel4.png"
+            "imageSrc": imageUrl("/Services/Electrical/designdel4.png")
         },
         {
             "title": "Earthing & lightning protection",
-            "imageSrc": "/Services/Electrical/designdel2.png",
+            "imageSrc": imageUrl("/Services/Electrical/designdel2.png"),
             "imageLabel": "Illustrative electrical layout reference",
             "description": "Design drawings detailing the building's earthing network and lightning protection arrangements to safeguard occupants, electrical equipment and infrastructure. These include earthing layouts, cable trenches, earthing connections and lightning protection provisions.",
             "tags": [
@@ -119,7 +120,7 @@ export const ELECTRICAL_SERVICE: ServiceContent = {
                 "Equipment Schedule",
                 "Cost Estimation"
             ],
-            "imageSrc": "/Services/Electrical/designdel3.png"
+            "imageSrc": imageUrl("/Services/Electrical/designdel3.png")
         }
     ],
     comparisonTitle: "AI Assisted Electrical Design",
@@ -318,25 +319,25 @@ export const HVAC_SERVICE: ServiceContent = {
             title: "HVAC DBR",
             description: "Sets the HVAC design criteria before drawings begin, including indoor and outdoor design conditions, system selection, fresh-air requirements and applicable project standards.",
             tags: ["Design conditions", "System selection", "Applicable codes"],
-            imageSrc: "/Services/HVAC/designdel2.png",
+            imageSrc: imageUrl("/Services/HVAC/designdel2.png"),
         },
         {
             title: "Heat load calculation",
             description: "Room-by-room cooling load calculations establish the capacity required for the selected HVAC equipment and help avoid inappropriate equipment sizing.",
             tags: ["Room-by-room loads", "Equipment sizing", "Fresh air"],
-            imageSrc: "/Services/HVAC/designdel6.png",
+            imageSrc: imageUrl("/Services/HVAC/designdel6.png"),
         },
         {
             title: "Ducting layouts",
             description: "Shows supply, return and fresh-air duct routes, duct sizes, diffuser positions and dampers, coordinated with ceiling levels and other building services.",
             tags: ["Duct sizing", "Diffuser layout", "Ceiling coordination"],
-            imageSrc: "/Services/HVAC/designdel3.png",
+            imageSrc: imageUrl("/Services/HVAC/designdel3.png"),
         },
         {
             title: "Chiller plans",
             description: "Defines the chiller plant arrangement, including chillers, pumps, cooling towers and chilled-water piping, with access and maintenance requirements considered in the layout.",
             tags: ["Plant layout", "Chilled water piping", "Pump selection"],
-            imageSrc: "/Services/HVAC/designdel4.png",
+            imageSrc: imageUrl("/Services/HVAC/designdel4.png"),
         },
         {
             title: "Ventilation & exhaust",
@@ -347,7 +348,7 @@ export const HVAC_SERVICE: ServiceContent = {
             title: "HVAC BOQ",
             description: "Lists HVAC equipment, materials and associated quantities from the design to support cost estimation, procurement and contractor tendering.",
             tags: ["Quantities", "Specifications", "Product recommendations"],
-            imageSrc: "/Services/HVAC/designdel5.png",
+            imageSrc: imageUrl("/Services/HVAC/designdel5.png"),
         },
     ],
     comparisonTitle: "AI Assisted HVAC Design",
@@ -575,25 +576,25 @@ export const PLUMBING_SERVICE: ServiceContent = {
             title: "Plumbing DBR",
             description: "Establishes the plumbing design criteria before drawings begin, including water demand, storage capacity, source of supply, hot-water requirements and applicable project standards.",
             tags: ["Water demand", "Storage & supply", "Applicable codes"],
-            imageSrc: "/Services/Plumbing/designdel4.png",
+            imageSrc: imageUrl("/Services/Plumbing/designdel4.png"),
         },
         {
             title: "Plumbing water supply",
             description: "Shows the cold- and hot-water distribution network across floors and toilets, including pipe sizes, routes and isolation valve locations.",
             tags: ["Cold & hot water", "Pipe sizing", "Valve locations"],
-            imageSrc: "/Services/Plumbing/designdel2.png",
+            imageSrc: imageUrl("/Services/Plumbing/designdel2.png"),
         },
         {
             title: "Plumbing drainage layout",
             description: "Maps soil, waste and rainwater drainage routes, showing pipe slopes, manholes and inspection chambers and their connection to the sewer or STP.",
             tags: ["Soil & waste", "Rainwater", "Manholes & slopes"],
-            imageSrc: "/Services/Plumbing/designdel5.png",
+            imageSrc: imageUrl("/Services/Plumbing/designdel5.png"),
         },
         {
             title: "Plumbing SLD",
             description: "Presents the plumbing riser and schematic diagrams, tracing pipe sizes, tanks, pumps and valves from the source of supply to the building's floors.",
             tags: ["Riser diagrams", "Pipe sizing", "Valves & pumps"],
-            imageSrc: "/Services/Plumbing/designdel3.png",
+            imageSrc: imageUrl("/Services/Plumbing/designdel3.png"),
         },
         {
             title: "Pump & tank sizing",
@@ -604,7 +605,7 @@ export const PLUMBING_SERVICE: ServiceContent = {
             title: "Plumbing BOQ",
             description: "Lists plumbing materials, equipment and associated quantities from the design to support cost estimation, procurement and contractor tendering.",
             tags: ["Quantities", "Specifications", "Product recommendations"],
-            imageSrc: "/Services/Plumbing/designdel1.png",
+            imageSrc: imageUrl("/Services/Plumbing/designdel1.png"),
         },
     ],
     comparisonTitle: "AI Assisted Plumbing Design",
@@ -727,25 +728,25 @@ export const FIRE_FIGHTING_SERVICE: ServiceContent = {
             title: "Fire-fighting DBR",
             description: "Establishes the fire-fighting design criteria before drawings begin, including building classification, hazard category, fire-water storage requirements and applicable codes.",
             tags: ["Occupancy class", "Hazard category", "NBC 2016 Part 4"],
-            imageSrc: "/Services/Fire-Fighting/designdel2.png",
+            imageSrc: imageUrl("/Services/Fire-Fighting/designdel2.png"),
         },
         {
             title: "Fire sprinkler layout",
             description: "Shows sprinkler head locations and coverage, pipe sizes based on hydraulic calculations, and the position of zone control valves.",
             tags: ["IS 15105", "Hydraulic calculations", "Zone valves"],
-            imageSrc: "/Services/Fire-Fighting/designdel4.png",
+            imageSrc: imageUrl("/Services/Fire-Fighting/designdel4.png"),
         },
         {
             title: "Fire hydrant layout",
             description: "Maps internal and yard hydrants, hose reels and fire brigade inlets so the planned system provides coverage throughout the building and site.",
             tags: ["Internal hydrants", "Yard hydrants", "Hose reels"],
-            imageSrc: "/Services/Fire-Fighting/designdel1.png",
+            imageSrc: imageUrl("/Services/Fire-Fighting/designdel1.png"),
         },
         {
             title: "Pump room & fire tanks",
             description: "Details the fire pump room arrangement and fire-water tank capacities, including the main, jockey and diesel pumps sized to the system demand.",
             tags: ["Fire pumps", "Tank capacity", "Pump room layout"],
-            imageSrc: "/Services/Fire-Fighting/designdel1.png",
+            imageSrc: imageUrl("/Services/Fire-Fighting/designdel1.png"),
         },
         {
             title: "Extinguisher layout",
@@ -756,7 +757,7 @@ export const FIRE_FIGHTING_SERVICE: ServiceContent = {
             title: "Fire-fighting BOQ",
             description: "Lists fire-fighting equipment, materials and associated quantities from the design to support cost estimation, procurement and contractor tendering.",
             tags: ["Quantities", "Specifications", "Product recommendations"],
-            imageSrc: "/Services/Fire-Fighting/designdel3.png",
+            imageSrc: imageUrl("/Services/Fire-Fighting/designdel3.png"),
         },
     ],
     comparisonTitle: "AI Assisted Fire-Fighting Design",
@@ -920,19 +921,19 @@ export const SAFETY_SECURITY_SERVICE: ServiceContent = {
             title: "Safety & security DBR",
             description: "Establishes the security design criteria before drawings begin, including areas to be secured, camera and access-control points, network backbone and recording requirements.",
             tags: ["Security zones", "Network backbone", "Recording & storage"],
-            imageSrc: "/Services/Safety-and-Security/designdel1.png",
+            imageSrc: imageUrl("/Services/Safety-and-Security/designdel1.png"),
         },
         {
             title: "CCTV wiring",
             description: "Shows camera locations, fields of view, cable routes to the network video recorder (NVR) and power provisions for each camera.",
             tags: ["Camera positions", "Field of view", "NVR & storage"],
-            imageSrc: "/Services/Safety-and-Security/designdel3.png",
+            imageSrc: imageUrl("/Services/Safety-and-Security/designdel3.png"),
         },
         {
             title: "Data and telephone wiring",
             description: "Maps data and telephone outlets room by room, along with structured cabling routes, rack locations and network switch capacity.",
             tags: ["Data outlets", "Structured cabling", "Rack locations"],
-            imageSrc: "/Services/Safety-and-Security/designdel2.png",
+            imageSrc: imageUrl("/Services/Safety-and-Security/designdel2.png"),
         },
         {
             title: "Access control",
@@ -948,7 +949,7 @@ export const SAFETY_SECURITY_SERVICE: ServiceContent = {
             title: "Safety & security BOQ",
             description: "Lists safety and security equipment, materials and associated quantities from the design to support cost estimation, procurement and contractor tendering.",
             tags: ["Quantities", "Specifications", "Product recommendations"],
-            imageSrc: "/Services/Safety-and-Security/designdel4.png",
+            imageSrc: imageUrl("/Services/Safety-and-Security/designdel4.png"),
         },
     ],
     comparisonTitle: "AI-assisted Safety and Security design",
@@ -966,12 +967,12 @@ export const SAFETY_SECURITY_SERVICE: ServiceContent = {
             "left": {
                 "label": "Design documentation",
                 "caption": "Data and Telephone Wiring",
-                "imageSrc": "/Services/Safety-and-Security/designdel2.png"
+                "imageSrc": imageUrl("/Services/Safety-and-Security/designdel2.png")
             },
             "right": {
                 "label": "Bill of quantities",
                 "caption": "Safety Security BOQ",
-                "imageSrc": "/Services/Safety-and-Security/designdel4.png"
+                "imageSrc": imageUrl("/Services/Safety-and-Security/designdel4.png")
             }
         }
     ],

@@ -4,6 +4,7 @@ import { Container } from "@/components/common/container";
 import { TrustSection } from "@/components/home/trust-section";
 import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "MEP Consultants in Hyderabad | HVAC Design | Shreshtha",
@@ -27,7 +28,7 @@ const WHY_WORK_ROWS = [
     num: "01",
     title: "Project delivery with no changes",
     desc: "Conflicts among services, structure, and architecture will be ironed out using coordinated designs and BIM clash detection before the actual construction takes place.",
-    img: "/location/hyderabad/card1.jpg",
+    img: imageUrl("/location/hyderabad/card1.jpg"),
     alt: "Project delivery with no changes",
     rev: false,
   },
@@ -35,7 +36,7 @@ const WHY_WORK_ROWS = [
     num: "02",
     title: "Code compliance and safety first",
     desc: "Our designs are in strict adherence to Hyderabad municipal requirements, NBC, IS codes, NFPA guidelines, and the necessary approval process.",
-    img: "/location/hyderabad/card2.jpg",
+    img: imageUrl("/location/hyderabad/card2.jpg"),
     alt: "Code compliance and safety first",
     rev: true,
   },
@@ -43,7 +44,7 @@ const WHY_WORK_ROWS = [
     num: "03",
     title: "MEP engineering consultancy from start to finish",
     desc: "We ensure feasibility studies, complete engineering consultancy till the final commissioning under one roof.",
-    img: "/location/hyderabad/card3.jpeg",
+    img: imageUrl("/location/hyderabad/card3.jpeg"),
     alt: "MEP engineering consultancy from start to finish",
     rev: false,
   },
@@ -51,7 +52,7 @@ const WHY_WORK_ROWS = [
     num: "04",
     title: "Energy-efficient design ",
     desc: "Our focus will be resource efficiency through efficient engineering and renewable integration.",
-    img: "/location/hyderabad/card4.jpg",
+    img: imageUrl("/location/hyderabad/card4.jpg"),
     alt: "Integrated Design Coordination",
     rev: true,
   },

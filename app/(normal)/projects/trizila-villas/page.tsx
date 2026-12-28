@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -22,13 +23,13 @@ export default function TrizilaVillasPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero
         title="Trizila Villas"
-        image="/Projects/Trizila Villas/trizila_villas_banner.webp"
+        image={imageUrl("/Projects/Trizila Villas/trizila_villas_banner.webp")}
       />
       <ProjectDetails
         info={projectInfo}
         description="Trizila Villas is a luxury villa community in Dubai, bringing together private residences within a thoughtfully planned residential setting. Shreshtha Consultants provided MEPF and BIM consultancy, including the design coordination of external MEP infrastructure and landscape utility services. The work extends beyond the individual villas to the shared infrastructure that connects the development and supports its overall living environment."
         images={[
-          "/Projects/Trizila Villas/trizila_villas_1.webp",
+          imageUrl("/Projects/Trizila Villas/trizila_villas_1.webp"),
         ]}
       />
     </main>

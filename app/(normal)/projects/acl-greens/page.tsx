@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import { ProjectHero } from "@/components/projects/project-hero";
 import { ProjectDetails } from "@/components/projects/project-details";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata: Metadata = {
   alternates: {
@@ -24,15 +25,15 @@ export default function AclGreenPage() {
     <main className="min-h-screen bg-[#F7F6F2]">
       <ProjectHero 
         title="ACL Green"
-        image="/Projects/ACL green/ACL green_hero.webp"
+        image={imageUrl("/Projects/ACL green/ACL green_hero.webp")}
       />
       <ProjectDetails 
         info={projectInfo}
         description="ACL's residential developments are known for quality and timely delivery. Shreshtha Consultants executed electrical and plumbing solutions that ensured modern utility infrastructure with a focus on sustainability and user comfort."
         images={[
-          "/Projects/ACL green/ACL green_img1.webp",
-          "/Projects/ACL green/ACL green_img2.webp",
-          "/Projects/ACL green/ACL green_img3.webp"
+          imageUrl("/Projects/ACL green/ACL green_img1.webp"),
+          imageUrl("/Projects/ACL green/ACL green_img2.webp"),
+          imageUrl("/Projects/ACL green/ACL green_img3.webp")
         ]}
       />
     </main>

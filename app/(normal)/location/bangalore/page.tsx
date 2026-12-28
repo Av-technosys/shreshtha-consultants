@@ -4,6 +4,7 @@ import { Container } from "@/components/common/container";
 import { TrustSection } from "@/components/home/trust-section";
 import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "MEP Consultants in Bangalore (Bengaluru) | Shreshtha",
@@ -27,7 +28,7 @@ const WHY_WORK_ROWS = [
     num: "01",
     title: "MEP Integration End-to-end",
     desc: "Single engineering vendor for mechanical, electrical, plumbing, and fire-fighting systems ensures better delivery times, fewer disputes among suppliers, and more predictable deliveries.",
-    img: "/location/bangalore/consultant-img1.jpg",
+    img: imageUrl("/location/bangalore/consultant-img1.jpg"),
     alt: "MEP Integration End-to-end",
     rev: false,
   },
@@ -35,7 +36,7 @@ const WHY_WORK_ROWS = [
     num: "02",
     title: "Local Regulations Awareness",
     desc: "Designing keeping in mind BBMP/Greater Bengaluru Authority, BESCOM, BWSSB, fire and building code regulations prevents any reworking during the approval process.",
-    img: "/location/bangalore/consultant-img2.jpg",
+    img: imageUrl("/location/bangalore/consultant-img2.jpg"),
     alt: "Local Regulations Awareness",
     rev: true,
   },
@@ -43,7 +44,7 @@ const WHY_WORK_ROWS = [
     num: "03",
     title: "Energy Performance Optimisation",
     desc: "Helps cut costs using energy modelling, appropriately sized HVAC and renewables integration thanks to in-house design software.",
-    img: "/location/bangalore/consultant-img3.jpeg",
+    img: imageUrl("/location/bangalore/consultant-img3.jpeg"),
     alt: "Energy Performance Optimisation",
     rev: false,
   },
@@ -51,7 +52,7 @@ const WHY_WORK_ROWS = [
     num: "04",
     title: "Precise BIM Coordination",
     desc: "Clash detection before construction reduces delays, site rework and cost revisions.",
-    img: "/location/bangalore/consultants-img4.png",
+    img: imageUrl("/location/bangalore/consultants-img4.png"),
     alt: "Precise BIM Coordination",
     rev: true,
   },

@@ -2,30 +2,31 @@
 
 import Image from "next/image";
 import { Container } from "@/components/common/container";
+import { imageUrl } from "@/lib/image-url";
 
 
 const clients = [
-  { name: "Client 20", src: "/Home/clients/logo-20.png" },
-  { name: "Client 19", src: "/Home/clients/logo-19.png" },
-  { name: "Client 18", src: "/Home/clients/logo-18.png" },
-  { name: "Client 17", src: "/Home/clients/logo-17.png" },
-  { name: "Client 16", src: "/Home/clients/logo-16.png" },
-  { name: "Client 15", src: "/Home/clients/logo-15.png" },
-  { name: "Client 14", src: "/Home/clients/logo-14.png" },
-  { name: "Client 13", src: "/Home/clients/logo-13.png" },
-  { name: "Client 12", src: "/Home/clients/logo-12.png" },
-  { name: "Client 11", src: "/Home/clients/logo-11.png" },
-  { name: "Client 10", src: "/Home/clients/logo-10.png" },
-  { name: "Client 9", src: "/Home/clients/logo-9.png" },
-  { name: "Client 8", src: "/Home/clients/logo-8.png" },
-  { name: "Client 7", src: "/Home/clients/logo-7.png" },
-  { name: "Client 6", src: "/Home/clients/logo-6.png" },
-  { name: "Client 5", src: "/Home/clients/logo-5.png" },
-  { name: "Client 4", src: "/Home/clients/logo-4.png" },
-  { name: "Client 3", src: "/Home/clients/logo-3.png" },
-  { name: "Client 2", src: "/Home/clients/logo-2.png" },
-  { name: "Client 1", src: "/Home/clients/logo-1.png" },
-  { name: "Client logo", src: "/Home/clients/untitled-design-12.png" },
+  { name: "Client 20", src: imageUrl("/Home/clients/logo-20.png") },
+  { name: "Client 19", src: imageUrl("/Home/clients/logo-19.png") },
+  { name: "Client 18", src: imageUrl("/Home/clients/logo-18.png") },
+  { name: "Client 17", src: imageUrl("/Home/clients/logo-17.png") },
+  { name: "Client 16", src: imageUrl("/Home/clients/logo-16.png") },
+  { name: "Client 15", src: imageUrl("/Home/clients/logo-15.png") },
+  { name: "Client 14", src: imageUrl("/Home/clients/logo-14.png") },
+  { name: "Client 13", src: imageUrl("/Home/clients/logo-13.png") },
+  { name: "Client 12", src: imageUrl("/Home/clients/logo-12.png") },
+  { name: "Client 11", src: imageUrl("/Home/clients/logo-11.png") },
+  { name: "Client 10", src: imageUrl("/Home/clients/logo-10.png") },
+  { name: "Client 9", src: imageUrl("/Home/clients/logo-9.png") },
+  { name: "Client 8", src: imageUrl("/Home/clients/logo-8.png") },
+  { name: "Client 7", src: imageUrl("/Home/clients/logo-7.png") },
+  { name: "Client 6", src: imageUrl("/Home/clients/logo-6.png") },
+  { name: "Client 5", src: imageUrl("/Home/clients/logo-5.png") },
+  { name: "Client 4", src: imageUrl("/Home/clients/logo-4.png") },
+  { name: "Client 3", src: imageUrl("/Home/clients/logo-3.png") },
+  { name: "Client 2", src: imageUrl("/Home/clients/logo-2.png") },
+  { name: "Client 1", src: imageUrl("/Home/clients/logo-1.png") },
+  { name: "Client logo", src: imageUrl("/Home/clients/untitled-design-12.png") },
 ];
 
 type ClientLogo = (typeof clients)[number];

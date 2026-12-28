@@ -4,6 +4,7 @@ import { Container } from "@/components/common/container";
 import { TrustSection } from "@/components/home/trust-section";
 import { ResendForm } from "@/components/forms/resend-form";
 import { Star, ChevronDown } from "lucide-react";
+import { imageUrl } from "@/lib/image-url";
 
 export const metadata = {
   title: "MEP & HVAC Consultants in Ahmedabad | Shreshtha",
@@ -27,7 +28,7 @@ const WHY_WORK_ROWS = [
     num: "01",
     title: "Proven Industry Experience",
     desc: "Our extensive project experience enables us to deliver practical and efficient MEP solutions across diverse building types.",
-    img: "/location/ahmedabad/card1.jpeg",
+    img: imageUrl("/location/ahmedabad/card1.jpeg"),
     alt: "Proven Industry Experience team",
     rev: false,
   },
@@ -35,7 +36,7 @@ const WHY_WORK_ROWS = [
     num: "02",
     title: "Integrated Design Coordination",
     desc: "We ensure effective coordination between mechanical, electrical, and plumbing systems to avoid conflicts during construction.",
-    img: "/location/ahmedabad/card2.jpg",
+    img: imageUrl("/location/ahmedabad/card2.jpg"),
     alt: "Integrated Design Coordination",
     rev: true,
   },
@@ -43,7 +44,7 @@ const WHY_WORK_ROWS = [
     num: "03",
     title: "Energy-Efficient & Sustainable Designs",
     desc: "Our designs focus on reducing energy consumption and operational costs while improving building performance.",
-    img: "/location/ahmedabad/card3.jpg",
+    img: imageUrl("/location/ahmedabad/card3.jpg"),
     alt: "Energy-Efficient & Sustainable Designs",
     rev: false,
   },
@@ -51,7 +52,7 @@ const WHY_WORK_ROWS = [
     num: "04",
     title: "Code Compliance & Quality Standards",
     desc: "All designs comply with NBC, IS codes, and applicable local authority regulations.",
-    img: "/location/ahmedabad/card4.jpg",
+    img: imageUrl("/location/ahmedabad/card4.jpg"),
     alt: "Integrated Design Coordination",
     rev: true,
   },
