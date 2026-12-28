@@ -151,7 +151,7 @@ export default function AIPage() {
       <section className="py-16 sm:py-20 lg:py-24" aria-label="AI design process video">
         <Container>
           <div className="mx-auto max-w-[900px] overflow-hidden rounded-[22px] bg-black shadow-[0_30px_70px_rgba(20,36,54,0.18)]">
-            <video controls playsInline preload="metadata" className="aspect-video w-full object-contain" src="/Home/AI-Video.mp4">Your browser does not support video playback.</video>
+            <video controls playsInline preload="metadata" className="aspect-video w-full object-contain" src={imageUrl("/Home/AI-Video.mp4")}>Your browser does not support video playback.</video>
           </div>
           <div className="mt-5 flex flex-wrap justify-center gap-2.5">
             {["In-House Tool", "Engineer-Reviewed"].map((tag) => <span key={tag} className="rounded-full border border-[#e3e0d8] bg-white px-5 py-2 font-archivo text-xs font-bold uppercase tracking-[0.08em]">{tag}</span>)}
