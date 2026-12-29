@@ -63,7 +63,6 @@ export async function createBlogAction(formData: FormData) {
   revalidatePath("/admin/blogs");
   revalidatePath("/blog");
   revalidatePath(`/blog/${slug}`);
-  revalidatePath("/blog/[slug]", "page");
   await refreshSitemapFile();
   redirect("/admin/blogs");
 }
@@ -87,7 +86,7 @@ export async function updateBlogAction(id: string, formData: FormData) {
     return rawContent.replace(/font-family\s*:\s*[^;"]+;?/gi, "");
   }
 
-  await updateAdminBlog(id, {
+  const previousSlug = await updateAdminBlog(id, {
     title,
     slug,
     content: cleanBlogHtml(getValue(formData, "content")),
@@ -104,15 +103,20 @@ export async function updateBlogAction(id: string, formData: FormData) {
   revalidatePath("/admin/blogs");
   revalidatePath("/blog");
   revalidatePath(`/blog/${slug}`);
-  revalidatePath("/blog/[slug]", "page");
+  if (previousSlug && previousSlug !== slug) {
+    revalidatePath(`/blog/${previousSlug}`);
+  }
   await refreshSitemapFile();
   redirect("/admin/blogs");
 }
 
 export async function deleteBlogAction(id: string) {
-  await deleteAdminBlog(id);
+  const slug = await deleteAdminBlog(id);
   revalidatePath("/admin/blogs");
   revalidatePath("/blog");
+  if (slug) {
+    revalidatePath(`/blog/${slug}`);
+  }
   await refreshSitemapFile();
   redirect("/admin/blogs");
 }

@@ -161,7 +161,13 @@ export async function updateAdminBlog(id: string, input: AdminBlogInput) {
   const category = await getOrCreateCategory(input.category);
   const now = new Date();
 
-  await db.transaction(async (tx) => {
+  return db.transaction(async (tx) => {
+    const [previous] = await tx
+      .select({ slug: blogs.slug })
+      .from(blogs)
+      .where(eq(blogs.id, id))
+      .for("update");
+
     await tx
       .update(blogs)
       .set({
@@ -194,11 +200,18 @@ export async function updateAdminBlog(id: string, input: AdminBlogInput) {
         }))
       );
     }
+
+    return previous?.slug;
   });
 }
 
 export async function deleteAdminBlog(id: string) {
-  await db.delete(blogs).where(eq(blogs.id, id));
+  const [deleted] = await db
+    .delete(blogs)
+    .where(eq(blogs.id, id))
+    .returning({ slug: blogs.slug });
+
+  return deleted?.slug;
 }
 
 export async function createAdminCategory(name: string) {

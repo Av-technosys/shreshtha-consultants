@@ -1,5 +1,6 @@
 
 import type { Metadata } from "next";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import Image from "next/image";
 import Link from "next/link";
 import { getPublishedBlogs, type AdminBlog } from "@/helpers/admin/blogs";
@@ -16,14 +17,17 @@ export const metadata: Metadata = {
 };
 
 export const runtime = "nodejs";
+export const revalidate = 3600;
 
 export default async function BlogPage() {
+  const isBuild = process.env.NEXT_PHASE === PHASE_PRODUCTION_BUILD;
   let blogPosts: AdminBlog[] = [];
   try {
-    if (process.env.DATABASE_URL) {
+    if (process.env.DATABASE_URL || !isBuild) {
       blogPosts = await getPublishedBlogs();
     }
   } catch (error) {
+    if (!isBuild) throw error;
     console.warn("Could not fetch blogs during build:", error);
   }
 
